@@ -16,6 +16,7 @@
 	"countries": ["CA"],
 	"lengthKm": 325,
 	"days": null,
+	"highestPointM": 210,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.rideautrail.org/",

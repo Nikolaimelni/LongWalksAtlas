@@ -16,6 +16,7 @@
 	"countries": ["KR"],
 	"lengthKm": 300,
 	"days": null,
+	"highestPointM": 800,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.durunubi.kr/4-1-1-walk-Road-view.do?pageNum=&theme_mng=T_THEME_MNG0000011152",

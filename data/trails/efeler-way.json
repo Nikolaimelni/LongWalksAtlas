@@ -16,6 +16,7 @@
 	"countries": ["TR"],
 	"lengthKm": 500,
 	"days": null,
+	"highestPointM": 2110,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.efeleryolu.com/",

@@ -98,11 +98,18 @@
 		"prevPhoto": "前の写真",
 		"nextPhoto": "次の写真",
 		"photoN": "写真 {{n}}/{{total}}",
-		"daysEstimated": "どの資料にも徒歩での日数が記載されていないため、1日あたりの歩{{pace}}に基づいて算出されている。"
+		"daysEstimated": "どの資料にも徒歩での日数が記載されていないため、1日あたりの歩{{pace}}に基づいて算出されている。",
+		"daysUnknown": "徒歩日数を示す資料がありません。このトレイルは高度順応がペースを左右する{{height}}を超えるため、アトラスでは距離から日数を計算していません。",
+		"stages": "区間と宿泊地",
+		"stage": "区間",
+		"gpx": "GPXファイルをダウンロード",
+		"gpxNote": "トラックはOpenStreetMapの線（ODbL）です。道標と異なる場合は道標に従ってください。"
 	},
 	"seo": {
 		"trailTitle": "{{title}}：ルートマップ、{{km}}、{{days}}",
-		"trailDescription": "{{summary}} {{km}}、{{days}}の徒歩旅行。"
+		"trailDescription": "{{summary}} {{km}}、{{days}}の徒歩旅行。",
+		"trailTitleNoDays": "{{title}}：ルートマップ、{{km}}",
+		"trailDescriptionNoDays": "{{summary}} {{km}}。"
 	},
 	"hub": {
 		"countryTitle": "{{country}}の長距離ハイキングコース",

@@ -12,6 +12,7 @@ const file: TrailFile = {
 	countries: ["TR"],
 	lengthKm: 760,
 	days: { min: 35, max: 35 },
+	stages: [],
 	bestSeason: ["apr"],
 	badges: [],
 	officialUrl: "https://cultureroutesinturkey.com/the-lycian-way/",
@@ -89,6 +90,9 @@ describe("trailJsonLd", () => {
 		};
 		expect(names(summary)).toEqual(["length", "days on foot"]);
 		expect(names({ ...summary, daysSource: "estimate" })).toEqual(["length"]);
+		expect(names({ ...summary, days: null, daysSource: "unknown" })).toEqual([
+			"length",
+		]);
 	});
 
 	it("puts the atlas above the trail in the breadcrumb", () => {

@@ -104,11 +104,18 @@
 		"prevPhoto": "Önceki fotoğraf",
 		"nextPhoto": "Sonraki fotoğraf",
 		"photoN": "Fotoğraf {{n}}/{{total}}",
-		"daysEstimated": "Hiçbir kaynak gün sayısını vermiyor, bu yüzden uzunluktan günde {{pace}} yürüyüşe göre hesaplandı."
+		"daysEstimated": "Hiçbir kaynak gün sayısını vermiyor, bu yüzden uzunluktan günde {{pace}} yürüyüşe göre hesaplandı.",
+		"daysUnknown": "Hiçbir kaynak yürüyüş gününü belirtmiyor. Rota, tempoyu irtifaya alışmanın belirlediği {{height}} üzerine çıkıyor, bu yüzden atlas gün sayısını uzunluktan hesaplamıyor.",
+		"stages": "Etaplar ve konaklama yerleri",
+		"stage": "Etap",
+		"gpx": "GPX dosyasını indir",
+		"gpxNote": "İz, OpenStreetMap çizgisidir, ODbL. İşaretlerle uyuşmadığı yerde işaretleri izleyin."
 	},
 	"seo": {
 		"trailTitle": "{{title}}: güzergâh haritası, {{km}}, {{days}}",
-		"trailDescription": "{{summary}} {{km}}, {{days}} yürüyüş."
+		"trailDescription": "{{summary}} {{km}}, {{days}} yürüyüş.",
+		"trailTitleNoDays": "{{title}}: güzergâh haritası, {{km}}",
+		"trailDescriptionNoDays": "{{summary}} {{km}}."
 	},
 	"hub": {
 		"countryTitle": "{{country}}’deki uzun mesafeli yürüyüş parkurları",

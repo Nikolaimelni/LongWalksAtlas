@@ -31,6 +31,9 @@ export function TrailNotes({
 			{summary.daysSource === "estimate" && (
 				<p>{t("trail.daysEstimated", { pace: format.pace })}</p>
 			)}
+			{summary.daysSource === "unknown" && (
+				<p>{t("trail.daysUnknown", { height: format.estimateCeiling })}</p>
+			)}
 			<h2 id="sources" className="mt-3 font-semibold text-ink first:mt-0">
 				{t("trail.sources")}
 			</h2>

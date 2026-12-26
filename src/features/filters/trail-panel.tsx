@@ -609,7 +609,7 @@ export function TrailPanel({
 										<span className="block font-medium">{titleOf(trail)}</span>
 										<span className="block truncate text-xs text-muted">
 											{format.countries(trail.countries)} ·{" "}
-											{format.km(trail.lengthKm)} · {format.daysOf(trail)}
+											{format.kmAndDays(trail)}
 										</span>
 									</span>
 								</Link>

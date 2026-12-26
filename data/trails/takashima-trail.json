@@ -16,6 +16,7 @@
 	"countries": ["JP"],
 	"lengthKm": 80,
 	"days": null,
+	"highestPointM": 960,
 	"bestSeason": ["may", "jun", "jul", "aug", "sep", "oct", "nov"],
 	"badges": [],
 	"officialUrl": "https://takashima-trail.jp/about",

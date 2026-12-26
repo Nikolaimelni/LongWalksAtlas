@@ -12,6 +12,8 @@ const trail: TrailFile = {
 	countries: ["IT"],
 	lengthKm: null,
 	days: null,
+	highestPointM: 800,
+	stages: [],
 	bestSeason: ["may"],
 	badges: [],
 	officialUrl: "https://example.org/",
@@ -32,6 +34,12 @@ describe("buildTrail", () => {
 		expect(summary.lengthSource).toBe("osm");
 		expect(summary.days).toEqual({ min: 3, max: 4 });
 		expect(summary.daysSource).toBe("estimate");
+	});
+
+	it("leaves the days out for a high trail without a source", () => {
+		const { summary } = buildTrail({ ...trail, highestPointM: 5320 }, [line]);
+		expect(summary.days).toBeNull();
+		expect(summary.daysSource).toBe("unknown");
 	});
 
 	it("prefers the official length and days", () => {

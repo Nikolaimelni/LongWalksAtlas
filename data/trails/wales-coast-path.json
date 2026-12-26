@@ -16,6 +16,7 @@
 	"countries": ["GB"],
 	"lengthKm": 1400,
 	"days": null,
+	"highestPointM": 360,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://cyfoethnaturiolcymru.gov.uk/days-out/wales-coast-path?lang=en",

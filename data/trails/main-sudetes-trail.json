@@ -16,6 +16,7 @@
 	"countries": ["PL"],
 	"lengthKm": 428.7,
 	"days": null,
+	"highestPointM": 1440,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://cotg.pttk.pl/odznaki/gss/punktacja/",

@@ -16,6 +16,7 @@
 	"countries": ["RU"],
 	"lengthKm": 1500,
 	"days": null,
+	"highestPointM": 3700,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://caucasiantrail.ru/",

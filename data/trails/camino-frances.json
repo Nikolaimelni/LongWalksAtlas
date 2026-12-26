@@ -16,6 +16,7 @@
 	"countries": ["FR", "ES"],
 	"lengthKm": null,
 	"days": null,
+	"highestPointM": 1500,
 	"bestSeason": ["apr", "may", "sep", "oct"],
 	"badges": ["unesco"],
 	"officialUrl": "https://www.spain.info/en/camino-santiago/french-way-camino-santiago/",

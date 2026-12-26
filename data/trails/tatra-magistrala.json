@@ -16,6 +16,7 @@
 	"countries": ["SK"],
 	"lengthKm": null,
 	"days": null,
+	"highestPointM": 2050,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://tatry.sk/en/tatranska-magistrala-part-one",

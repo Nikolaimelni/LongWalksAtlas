@@ -140,7 +140,7 @@ export function HubPage({ data }: Props) {
 								</h2>
 								<p className="mt-1 text-sm text-muted">
 									<CountryList codes={tr.summary.countries} linked={false} /> ·{" "}
-									{format.km(tr.summary.lengthKm)} · {format.daysOf(tr.summary)}
+									{format.kmAndDays(tr.summary)}
 								</p>
 								{tr.content && (
 									<p

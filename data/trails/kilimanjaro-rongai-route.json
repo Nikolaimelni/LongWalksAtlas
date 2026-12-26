@@ -15,13 +15,17 @@
 	},
 	"countries": ["TZ"],
 	"lengthKm": null,
-	"days": null,
+	"days": {
+		"min": 6,
+		"max": 7
+	},
 	"bestSeason": ["jul", "aug", "sep", "dec", "jan", "feb"],
 	"badges": ["unesco"],
 	"officialUrl": "https://tanzaniaparks.go.tz/kilimanjaro/visitor-guide",
 	"sources": [
 		"https://tanzaniaparks.go.tz/kilimanjaro/visitor-guide",
-		"https://www.tanzaniaparks.go.tz/uploads/publications/en-1633175047-KI-ENG.pdf"
+		"https://www.tanzaniaparks.go.tz/uploads/publications/en-1633175047-KI-ENG.pdf",
+		"https://www.responsibletravel.com/holidays/kilimanjaro/travel-guide/kilimanjaro-routes"
 	],
 	"photo": {
 		"commons": "File:Mawenzi-from-Kibohut 16001200.jpg"

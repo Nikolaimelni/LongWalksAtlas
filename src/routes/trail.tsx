@@ -18,6 +18,7 @@ import { loadGallery, loadTrailFile } from "~/features/trails/trail-files";
 import { TrailImage } from "~/features/trails/trail-image";
 import { trailJsonLd } from "~/features/trails/trail-json-ld";
 import { TrailNotes } from "~/features/trails/trail-notes";
+import { TrailStages } from "~/features/trails/trail-stages";
 import { trailColor } from "~/features/trails/trail-style";
 import { photos, trailsIndex } from "~/features/trails/trails-index";
 import {
@@ -91,19 +92,17 @@ export function meta({ loaderData, params, matches }: Route.MetaArgs) {
 	const { content, summary, photo, languages } = loaderData;
 	const t = getI18n(layout.lang, layout.messages).getFixedT(layout.lang);
 	const format = trailFormat(t, layout.lang);
-	const facts = {
-		km: format.km(summary.lengthKm),
-		days: format.daysOf(summary),
-	};
-	const description = t("seo.trailDescription", {
-		summary: content.summary,
-		...facts,
-	});
+	const km = format.km(summary.lengthKm);
+	const days = format.daysOf(summary);
+	const title = days
+		? t("seo.trailTitle", { title: content.title, km, days })
+		: t("seo.trailTitleNoDays", { title: content.title, km });
+	const description = days
+		? t("seo.trailDescription", { summary: content.summary, km, days })
+		: t("seo.trailDescriptionNoDays", { summary: content.summary, km });
 	const url = absoluteUrl(`/${layout.lang}/trail/${summary.slug}/`);
 	return [
-		{
-			title: `${t("seo.trailTitle", { title: content.title, ...facts })} · ${app}`,
-		},
+		{ title: `${title} · ${app}` },
 		{ name: "description", content: description },
 		{ property: "og:type", content: "article" },
 		{ property: "og:title", content: content.title },
@@ -135,7 +134,9 @@ export default function Trail({ loaderData }: Route.ComponentProps) {
 	const hasRelated = related.crosses.length > 0 || related.nearby.length > 0;
 	// The aside runs beside every block of the text column. A fixed span left an empty
 	// row, and an extra gap, on trails without a story or related trails.
-	const textRows = 3 + (body ? 1 : 0) + (hasRelated ? 1 : 0);
+	const hasStages = file.stages.length > 0;
+	const textRows =
+		3 + (hasStages ? 1 : 0) + (body ? 1 : 0) + (hasRelated ? 1 : 0);
 
 	const jsonLd = trailJsonLd({
 		summary,
@@ -271,13 +272,21 @@ export default function Trail({ loaderData }: Route.ComponentProps) {
 					</a>
 				</aside>
 
+				{hasStages && (
+					<TrailStages
+						stages={file.stages}
+						slug={summary.slug}
+						className="lg:col-start-1"
+					/>
+				)}
+
 				{body && (
 					<section aria-labelledby="story" className="lg:col-start-1">
 						<h2 id="story" className="font-display text-xl font-semibold">
 							{t("trail.story")}
 						</h2>
 						<div
-							className="mt-3 max-w-prose leading-relaxed [&_a]:underline [&_p]:mb-4"
+							className="mt-3 max-w-prose leading-relaxed [&_a]:underline [&_h3]:mt-6 [&_h3]:mb-2 [&_h3]:font-semibold [&_li]:mb-1 [&_p]:mb-4 [&_ul]:mb-4 [&_ul]:list-disc [&_ul]:pl-5"
 							lang={content.lang}
 							// biome-ignore lint/security/noDangerouslySetInnerHtml: scripts/build-content.ts holds every story to a short list of tags and link schemes and fails the build on anything else
 							dangerouslySetInnerHTML={{ __html: body }}

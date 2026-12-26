@@ -15,7 +15,10 @@
 	},
 	"countries": ["NP"],
 	"lengthKm": 250,
-	"days": null,
+	"days": {
+		"min": 21,
+		"max": 21
+	},
 	"bestSeason": ["mar", "apr", "may", "sep", "oct", "nov"],
 	"badges": [],
 	"officialUrl": "https://trade.ntb.gov.np/tourist-destination/annapurna-region/",

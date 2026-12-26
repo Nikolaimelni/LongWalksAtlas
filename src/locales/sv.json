@@ -104,11 +104,18 @@
 		"prevPhoto": "Föregående foto",
 		"nextPhoto": "Nästa foto",
 		"photoN": "Foto {{n}} av {{total}}",
-		"daysEstimated": "Ingen källa anger antalet dagar, så de är beräknade utifrån längden med {{pace}} per dag."
+		"daysEstimated": "Ingen källa anger antalet dagar, så de är beräknade utifrån längden med {{pace}} per dag.",
+		"daysUnknown": "Ingen källa anger antalet dagar. Leden går över {{height}}, där höjdanpassningen avgör tempot, så atlasen räknar inte fram dem ur längden.",
+		"stages": "Etapper och övernattning",
+		"stage": "Etapp",
+		"gpx": "Ladda ner GPX-filen",
+		"gpxNote": "Spåret är linjen från OpenStreetMap, ODbL. Följ markeringarna där de skiljer sig åt."
 	},
 	"seo": {
-		"trailTitle": "{{title}}n: ruttskarta, {{km}}, {{days}}",
-		"trailDescription": "{{summary}} {{km}}, {{days}} till fots."
+		"trailTitle": "{{title}}: ruttskarta, {{km}}, {{days}}",
+		"trailDescription": "{{summary}} {{km}}, {{days}} till fots.",
+		"trailTitleNoDays": "{{title}}: ruttskarta, {{km}}",
+		"trailDescriptionNoDays": "{{summary}} {{km}}."
 	},
 	"hub": {
 		"countryTitle": "Långdistansvandringsleder på {{country}}t",

@@ -16,6 +16,7 @@
 	"countries": ["PT", "ES"],
 	"lengthKm": 620,
 	"days": null,
+	"highestPointM": 480,
 	"bestSeason": ["apr", "may", "jun", "sep", "oct"],
 	"badges": ["coe-cultural-route"],
 	"officialUrl": "https://www.visitportugal.com/pt-pt/destinos/porto-e-norte/229178",

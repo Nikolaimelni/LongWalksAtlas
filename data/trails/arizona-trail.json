@@ -16,6 +16,7 @@
 	"countries": ["US"],
 	"lengthKm": 1287,
 	"days": null,
+	"highestPointM": 2800,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://aztrail.org/",

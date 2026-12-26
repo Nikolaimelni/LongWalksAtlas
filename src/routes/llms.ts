@@ -10,7 +10,8 @@ export async function loader() {
 		.map((t) => {
 			const text = content[t.slug];
 			const title = text?.title ?? t.name.original;
-			return `- [${title}](${absoluteUrl(`/en/trail/${t.slug}/`)}): ${text?.summary ?? ""} ${t.lengthKm} km, ${t.days.min}–${t.days.max} days on foot.`;
+			const days = t.days ? `, ${t.days.min}–${t.days.max} days on foot` : "";
+			return `- [${title}](${absoluteUrl(`/en/trail/${t.slug}/`)}): ${text?.summary ?? ""} ${t.lengthKm} km${days}.`;
 		})
 		.join("\n");
 

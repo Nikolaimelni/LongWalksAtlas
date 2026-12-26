@@ -16,6 +16,7 @@
 	"countries": ["GB"],
 	"lengthKm": 285,
 	"days": null,
+	"highestPointM": 700,
 	"bestSeason": ["apr", "may", "jun", "jul", "aug", "sep", "oct"],
 	"badges": [],
 	"officialUrl": "https://www.nationaltrail.co.uk/en_GB/trails/offas-dyke-path/",

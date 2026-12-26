@@ -45,6 +45,41 @@ test("days worked out from the length are marked as an estimate", async ({
 	).toBeVisible();
 });
 
+test("a high trail without a source for its days gives no figure", async ({
+	page,
+}) => {
+	const high = trails.find((t) => t.daysSource === "unknown");
+	test.skip(!high, "every high trail has its days from a source");
+	await page.goto(`/en/trail/${high?.slug}/`);
+	await expect(page).toHaveTitle(/route map, [\d,]+ km · /);
+	await expect(page.getByText("On foot", { exact: true })).toHaveCount(0);
+	await expect(
+		page.getByText("The trail goes above 3,000 m", { exact: false }),
+	).toBeVisible();
+});
+
+test("a trail with stages lists them and offers its GPX file", async ({
+	page,
+	request,
+}) => {
+	await page.goto("/ru/trail/fishermens-trail/");
+	const stages = page.getByRole("region", { name: "Этапы и ночёвки" });
+	await expect(stages.getByRole("row")).toHaveCount(14);
+	await expect(
+		stages.getByRole("row", { name: /São Torpes – Porto Covo/ }),
+	).toContainText("10,2 км");
+	const href = await stages
+		.getByRole("link", { name: "Скачать GPX" })
+		.getAttribute("href");
+	const gpx = await (await request.get(href ?? "")).text();
+	expect(gpx).toContain('<trkpt lat="37.927564" lon="-8.806794"/>');
+	expect(
+		await page.evaluate(
+			() => document.documentElement.scrollWidth <= window.innerWidth,
+		),
+	).toBe(true);
+});
+
 test("a trail page is described for search engines", async ({ page }) => {
 	await page.goto("/en/trail/tour-du-mont-blanc/");
 	await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(

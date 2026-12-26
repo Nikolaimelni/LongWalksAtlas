@@ -104,11 +104,18 @@
 		"prevPhoto": "Vorige foto",
 		"nextPhoto": "Volgende foto",
 		"photoN": "Foto {{n}} van {{total}}",
-		"daysEstimated": "Geen bron noemt het aantal dagen, dus dat is berekend uit de lengte bij {{pace}} per dag."
+		"daysEstimated": "Geen bron noemt het aantal dagen, dus dat is berekend uit de lengte bij {{pace}} per dag.",
+		"daysUnknown": "Geen enkele bron noemt het aantal dagen. De route komt boven {{height}}, waar het wennen aan de hoogte het tempo bepaalt, dus de atlas berekent het niet uit de lengte.",
+		"stages": "Etappes en overnachtingsplaatsen",
+		"stage": "Etappe",
+		"gpx": "GPX-bestand downloaden",
+		"gpxNote": "De track is de lijn uit OpenStreetMap, ODbL. Wijkt die af van de markering, volg dan de markering."
 	},
 	"seo": {
-		"trailTitle": "{{title}}n: routekaart, {{km}}, {{days}}",
-		"trailDescription": "{{summary}} {{km}}, {{days}} te voet."
+		"trailTitle": "{{title}}: routekaart, {{km}}, {{days}}",
+		"trailDescription": "{{summary}} {{km}}, {{days}} te voet.",
+		"trailTitleNoDays": "{{title}}: routekaart, {{km}}",
+		"trailDescriptionNoDays": "{{summary}} {{km}}."
 	},
 	"hub": {
 		"countryTitle": "Langeafstandswandelroutes in het {{country}}",

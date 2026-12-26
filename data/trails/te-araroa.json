@@ -16,6 +16,7 @@
 	"countries": ["NZ"],
 	"lengthKm": 3000,
 	"days": null,
+	"highestPointM": 1930,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.teararoa.org.nz/the-trail/",

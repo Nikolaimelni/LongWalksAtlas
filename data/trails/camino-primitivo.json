@@ -16,6 +16,7 @@
 	"countries": ["ES"],
 	"lengthKm": 325,
 	"days": null,
+	"highestPointM": 1150,
 	"bestSeason": ["apr", "may", "sep", "oct"],
 	"badges": ["unesco"],
 	"officialUrl": "https://www.spain.info/en/camino-santiago/primitive-way-camino-santiago/",

@@ -15,11 +15,17 @@
 	},
 	"countries": ["US"],
 	"lengthKm": 266,
-	"days": null,
+	"days": {
+		"min": 10,
+		"max": 15
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://tahoerimtrail.org/",
-	"sources": ["https://tahoerimtrail.org/"],
+	"sources": [
+		"https://tahoerimtrail.org/",
+		"https://www.backpacker.com/trips/tahoe-rim-trail/"
+	],
 	"photo": {
 		"commons": "File:Tahoe Rim Trail SL.jpg"
 	},

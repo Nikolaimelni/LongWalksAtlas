@@ -15,11 +15,17 @@
 	},
 	"countries": ["US"],
 	"lengthKm": 4989,
-	"days": null,
+	"days": {
+		"min": 150,
+		"max": 210
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://cdtcoalition.org/",
-	"sources": ["https://cdtcoalition.org/"],
+	"sources": [
+		"https://cdtcoalition.org/",
+		"https://cdtcoalition.org/explore-the-trail/thruhiking/"
+	],
 	"photo": {
 		"commons": "File:Continental divide trail in Weminuche Wilderness.jpg"
 	},

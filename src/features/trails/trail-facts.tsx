@@ -8,6 +8,7 @@ type Props = { summary: TrailSummary; file: TrailFile; className?: string };
 export function TrailFacts({ summary, file, className }: Props) {
 	const { t } = useTranslation();
 	const format = useTrailFormat();
+	const days = format.daysOf(summary);
 	const loop =
 		file.start.coords[0] === file.end.coords[0] &&
 		file.start.coords[1] === file.end.coords[1];
@@ -39,10 +40,12 @@ export function TrailFacts({ summary, file, className }: Props) {
 					<dt className="text-muted">{t("trail.length")}</dt>
 					<dd className="font-semibold">{format.km(summary.lengthKm)}</dd>
 				</div>
-				<div>
-					<dt className="text-muted">{t("trail.duration")}</dt>
-					<dd className="font-semibold">{format.daysOf(summary)}</dd>
-				</div>
+				{days && (
+					<div>
+						<dt className="text-muted">{t("trail.duration")}</dt>
+						<dd className="font-semibold">{days}</dd>
+					</div>
+				)}
 				<div>
 					<dt className="text-muted">{t("trail.countries")}</dt>
 					<dd className="font-semibold">

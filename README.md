@@ -6,7 +6,8 @@ A world map of long-distance walking trails, from the Camino de Santiago to Te A
 Tap a line for a photo and a short note, or open the trail's page for the full story
 and a link to the official site.
 
-It's a reference. There are no stages, huts or GPS tracks.
+Most pages are a short reference. The Fishermen's Trail is the first with stages, transport,
+seasons, costs and a GPX file; the other popular trails are to follow.
 
 ## Running it
 
@@ -37,7 +38,11 @@ A trail is a JSON file in `data/trails/` plus its English text in
 per language. Map lines and photos are downloaded once and committed, so the build
 needs no network.
 
-The 186 trails were collected by an AI research agent and checked by hand.
+Days on foot come from a source where there is one. Otherwise they are worked out from the
+length and marked with ≈, but never for a trail that goes above 3,000 m, where a page without
+a source says so. That is why a trail without `days` has to state its `highestPointM`.
+
+The 205 trails were collected by an AI research agent and checked by hand.
 
 Translations into 14 languages were made with DeepL and Claude. Nobody fluent has
 read most of them, so expect the odd stiff sentence.

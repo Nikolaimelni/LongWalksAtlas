@@ -104,11 +104,18 @@
 		"prevPhoto": "Previous photo",
 		"nextPhoto": "Next photo",
 		"photoN": "Photo {{n}} of {{total}}",
-		"daysEstimated": "No source gives the days on foot, so they are worked out from the length at {{pace}} a day."
+		"daysEstimated": "No source gives the days on foot, so they are worked out from the length at {{pace}} a day.",
+		"daysUnknown": "No source gives the days on foot. The trail goes above {{height}}, where getting used to the altitude sets the pace, so the atlas does not work them out from the length.",
+		"stages": "Stages and overnight stops",
+		"stage": "Stage",
+		"gpx": "Download the GPX file",
+		"gpxNote": "The track is the OpenStreetMap line, ODbL. Where it differs from the waymarks, follow the waymarks."
 	},
 	"seo": {
 		"trailTitle": "{{title}}: route map, {{km}}, {{days}}",
-		"trailDescription": "{{summary}} {{km}}, {{days}} on foot."
+		"trailDescription": "{{summary}} {{km}}, {{days}} on foot.",
+		"trailTitleNoDays": "{{title}}: route map, {{km}}",
+		"trailDescriptionNoDays": "{{summary}} {{km}}."
 	},
 	"hub": {
 		"countryTitle": "Long-distance hiking trails in {{country}}",

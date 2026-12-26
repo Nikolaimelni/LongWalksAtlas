@@ -16,6 +16,7 @@
 	"countries": ["TR"],
 	"lengthKm": 850,
 	"days": null,
+	"highestPointM": 1060,
 	"bestSeason": ["apr", "may"],
 	"badges": [],
 	"officialUrl": "https://kariayolu.com/",

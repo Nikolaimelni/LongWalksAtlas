@@ -15,12 +15,16 @@
 	},
 	"countries": ["PE"],
 	"lengthKm": 50,
-	"days": null,
+	"days": {
+		"min": 3,
+		"max": 4
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://andina.pe/ingles/noticia-fiestas-patrias-consejos-para-disfrutar-de-visita-al-parque-nacional-huascaran-718738.aspx",
 	"sources": [
-		"https://andina.pe/ingles/noticia-fiestas-patrias-consejos-para-disfrutar-de-visita-al-parque-nacional-huascaran-718738.aspx"
+		"https://andina.pe/ingles/noticia-fiestas-patrias-consejos-para-disfrutar-de-visita-al-parque-nacional-huascaran-718738.aspx",
+		"https://en.wikivoyage.org/wiki/Santa_Cruz_Trek"
 	],
 	"photo": {
 		"commons": "File:Laguna Taullicocha desde Punta Unión 1.jpg"

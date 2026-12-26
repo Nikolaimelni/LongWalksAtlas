@@ -13,6 +13,7 @@ import { DataError } from "./data-error.ts";
 import { haversineKm, mainLine } from "./geo/main-line.ts";
 import { mergeLines } from "./geo/merge-lines.ts";
 import { findNeighbours } from "./geo/neighbours.ts";
+import { toGpx } from "./gpx.ts";
 import { log } from "./log.ts";
 import { collectWays } from "./osm/collect-ways.ts";
 import { loadRelationTree } from "./osm/relation-tree.ts";
@@ -81,7 +82,7 @@ async function buildOne(trail: TrailFile, refresh: boolean) {
 	} else {
 		log.info(report, "built");
 	}
-	return built;
+	return { ...built, lines };
 }
 
 async function main() {
@@ -94,6 +95,7 @@ async function main() {
 	const details: TrailFeature[] = [];
 	const failed: string[] = [];
 	await mkdir(join(publicDir, "trails"), { recursive: true });
+	await mkdir(join(publicDir, "gpx"), { recursive: true });
 
 	for (const trail of trails) {
 		try {
@@ -108,6 +110,12 @@ async function main() {
 					features: [built.detail, ...built.detailGaps],
 				}),
 			);
+			if (trail.stages.length > 0) {
+				await writeFile(
+					join(publicDir, "gpx", `${trail.slug}.gpx`),
+					toGpx(trail, built.lines),
+				);
+			}
 		} catch (error) {
 			if (!(error instanceof DataError)) throw error;
 			log.error({ slug: trail.slug, code: error.code }, error.message);

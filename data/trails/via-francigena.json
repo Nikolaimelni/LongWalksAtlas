@@ -16,6 +16,7 @@
 	"countries": ["GB", "FR", "CH", "IT"],
 	"lengthKm": 3200,
 	"days": null,
+	"highestPointM": 2510,
 	"bestSeason": [],
 	"badges": ["coe-cultural-route"],
 	"officialUrl": "https://www.coe.int/web/cultural-routes/the-via-francigena",

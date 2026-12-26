@@ -20,6 +20,7 @@ export function TrailPreview({ trail, content, photo, variant }: Props) {
 	const { t } = useTranslation();
 	const lang = useLang();
 	const format = useTrailFormat();
+	const days = format.daysOf(trail);
 	const color = trailColor(trail.type);
 	const page = `/${lang}/trail/${trail.slug}/`;
 
@@ -75,10 +76,12 @@ export function TrailPreview({ trail, content, photo, variant }: Props) {
 					<dt className="text-muted">{t("trail.length")}</dt>
 					<dd className="font-semibold">{format.km(trail.lengthKm)}</dd>
 				</div>
-				<div>
-					<dt className="text-muted">{t("trail.duration")}</dt>
-					<dd className="font-semibold">{format.daysOf(trail)}</dd>
-				</div>
+				{days && (
+					<div>
+						<dt className="text-muted">{t("trail.duration")}</dt>
+						<dd className="font-semibold">{days}</dd>
+					</div>
+				)}
 			</dl>
 			{variant === "sheet" && (
 				<Link

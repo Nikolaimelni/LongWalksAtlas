@@ -116,11 +116,18 @@
 		"prevPhoto": "Poprzednie zdjęcie",
 		"nextPhoto": "Następne zdjęcie",
 		"photoN": "Zdjęcie {{n}} z {{total}}",
-		"daysEstimated": "Żadne źródło nie podaje liczby dni, więc obliczono ją na podstawie długości przy {{pace}} dziennie."
+		"daysEstimated": "Żadne źródło nie podaje liczby dni, więc obliczono ją na podstawie długości przy {{pace}} dziennie.",
+		"daysUnknown": "Żadne źródło nie podaje liczby dni. Szlak prowadzi powyżej {{height}}, gdzie tempo wyznacza aklimatyzacja, dlatego atlas nie oblicza jej z długości.",
+		"stages": "Etapy i noclegi",
+		"stage": "Etap",
+		"gpx": "Pobierz plik GPX",
+		"gpxNote": "Ślad to linia z OpenStreetMap, ODbL. Jeśli różni się od oznakowania, idź za oznakowaniem."
 	},
 	"seo": {
 		"trailTitle": "{{title}}: mapa trasy, {{km}}, {{days}}",
-		"trailDescription": "{{summary}} {{km}}, {{days}} wędrówki."
+		"trailDescription": "{{summary}} {{km}}, {{days}} wędrówki.",
+		"trailTitleNoDays": "{{title}}: mapa trasy, {{km}}",
+		"trailDescriptionNoDays": "{{summary}} {{km}}."
 	},
 	"hub": {
 		"countryTitle": "Długodystansowe szlaki turystyczne w{{country}}",

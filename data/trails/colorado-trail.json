@@ -15,11 +15,17 @@
 	},
 	"countries": ["US"],
 	"lengthKm": 912,
-	"days": null,
+	"days": {
+		"min": 28,
+		"max": 42
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://coloradotrail.org/trail/",
-	"sources": ["https://coloradotrail.org/trail/"],
+	"sources": [
+		"https://coloradotrail.org/trail/",
+		"https://coloradotrail.org/trail/faq/"
+	],
 	"photo": {
 		"commons": "File:View from Colorado Trail, overlooking South Park, near Kenosha Pass.jpg"
 	},

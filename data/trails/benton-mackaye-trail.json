@@ -16,6 +16,7 @@
 	"countries": ["US"],
 	"lengthKm": 463,
 	"days": null,
+	"highestPointM": 1750,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://bmta.org/",

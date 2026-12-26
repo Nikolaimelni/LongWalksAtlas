@@ -15,7 +15,10 @@
 	},
 	"countries": ["NP"],
 	"lengthKm": null,
-	"days": null,
+	"days": {
+		"min": 14,
+		"max": 14
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://ntb.gov.np/everest-base-camp",

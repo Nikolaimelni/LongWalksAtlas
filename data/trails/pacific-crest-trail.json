@@ -15,11 +15,17 @@
 	},
 	"countries": ["US", "CA"],
 	"lengthKm": 4265,
-	"days": null,
+	"days": {
+		"min": 120,
+		"max": 180
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.pcta.org/",
-	"sources": ["https://www.pcta.org/discover-the-trail/"],
+	"sources": [
+		"https://www.pcta.org/discover-the-trail/",
+		"https://en.wikivoyage.org/wiki/Pacific_Crest_Trail"
+	],
 	"photo": {
 		"commons": "File:Ritter Range Pacific Crest Trail.jpg"
 	},

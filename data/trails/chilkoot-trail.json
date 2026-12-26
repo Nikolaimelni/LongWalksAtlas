@@ -16,6 +16,7 @@
 	"countries": ["US", "CA"],
 	"lengthKm": 53,
 	"days": null,
+	"highestPointM": 1100,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.nps.gov/klgo/planyourvisit/chilkoottrail.htm",

@@ -16,6 +16,7 @@
 	"countries": ["LT", "PL"],
 	"lengthKm": 500.8,
 	"days": null,
+	"highestPointM": 180,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://caminolituano.com/camino-lituano/",

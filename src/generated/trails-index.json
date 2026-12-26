@@ -342,11 +342,8 @@
 		"badges": [],
 		"lengthKm": 1500,
 		"lengthSource": "official",
-		"days": {
-			"min": 60,
-			"max": 75
-		},
-		"daysSource": "estimate",
+		"days": null,
+		"daysSource": "unknown",
 		"bbox": [
 			39.5882,
 			41.9756,
@@ -819,10 +816,10 @@
 		"lengthKm": 250,
 		"lengthSource": "official",
 		"days": {
-			"min": 10,
-			"max": 13
+			"min": 21,
+			"max": 21
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			83.5939,
 			28.2542,
@@ -2125,10 +2122,10 @@
 		"lengthKm": 50,
 		"lengthSource": "official",
 		"days": {
-			"min": 2,
-			"max": 3
+			"min": 3,
+			"max": 4
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-77.7755,
 			-9.0001,
@@ -2167,10 +2164,10 @@
 		"lengthKm": 63,
 		"lengthSource": "osm",
 		"days": {
-			"min": 3,
-			"max": 3
+			"min": 6,
+			"max": 6
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-71.3162,
 			-13.8256,
@@ -2346,10 +2343,10 @@
 		"lengthKm": 912,
 		"lengthSource": "official",
 		"days": {
-			"min": 36,
-			"max": 46
+			"min": 28,
+			"max": 42
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-108.0388,
 			37.3314,
@@ -2390,10 +2387,10 @@
 		"lengthKm": 4989,
 		"lengthSource": "official",
 		"days": {
-			"min": 200,
-			"max": 249
+			"min": 150,
+			"max": 210
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-113.9362,
 			31.4954,
@@ -2714,10 +2711,10 @@
 		"lengthKm": 54,
 		"lengthSource": "osm",
 		"days": {
-			"min": 2,
-			"max": 3
+			"min": 14,
+			"max": 14
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			86.7097,
 			27.6879,
@@ -3704,10 +3701,10 @@
 		"lengthKm": 79,
 		"lengthSource": "official",
 		"days": {
-			"min": 3,
-			"max": 4
+			"min": 5,
+			"max": 6
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-118.7491,
 			36.4559,
@@ -3931,9 +3928,9 @@
 		"lengthSource": "official",
 		"days": {
 			"min": 14,
-			"max": 17
+			"max": 21
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-119.5586,
 			36.5589,
@@ -4771,10 +4768,10 @@
 		"lengthKm": 43,
 		"lengthSource": "osm",
 		"days": {
-			"min": 2,
-			"max": 2
+			"min": 6,
+			"max": 8
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			37.1343,
 			-3.1125,
@@ -4958,10 +4955,10 @@
 		"lengthKm": 48,
 		"lengthSource": "osm",
 		"days": {
-			"min": 2,
-			"max": 2
+			"min": 6,
+			"max": 7
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			37.237,
 			-3.2195,
@@ -5057,10 +5054,10 @@
 		"lengthKm": 34,
 		"lengthSource": "osm",
 		"days": {
-			"min": 1,
-			"max": 2
+			"min": 5,
+			"max": 6
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			37.354,
 			-3.2436,
@@ -5756,10 +5753,10 @@
 		"lengthKm": 4265,
 		"lengthSource": "official",
 		"days": {
-			"min": 171,
-			"max": 213
+			"min": 120,
+			"max": 180
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-123.2582,
 			32.6046,
@@ -5804,11 +5801,8 @@
 		"badges": [],
 		"lengthKm": 1313,
 		"lengthSource": "official",
-		"days": {
-			"min": 53,
-			"max": 66
-		},
-		"daysSource": "estimate",
+		"days": null,
+		"daysSource": "unknown",
 		"bbox": [
 			67.7968,
 			36.9897,
@@ -6397,10 +6391,10 @@
 		"lengthKm": 34,
 		"lengthSource": "osm",
 		"days": {
-			"min": 1,
-			"max": 2
+			"min": 6,
+			"max": 7
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			37.354,
 			-3.0817,
@@ -6479,10 +6473,10 @@
 		"type": "coastal",
 		"region": "europe",
 		"start": {
-			"name": "Porto Covo",
+			"name": "São Torpes",
 			"coords": [
-				-8.792,
-				37.852
+				-8.8068,
+				37.9276
 			]
 		},
 		"end": {
@@ -6519,7 +6513,7 @@
 			-8.9909,
 			37.0072,
 			-8.668,
-			37.8516
+			37.9276
 		],
 		"crosses": [
 			"rota-vicentina-historical-way"
@@ -7341,10 +7335,10 @@
 		"lengthKm": 266,
 		"lengthSource": "official",
 		"days": {
-			"min": 11,
-			"max": 13
+			"min": 10,
+			"max": 15
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-120.2501,
 			38.7222,
@@ -8276,10 +8270,10 @@
 		"lengthKm": 26,
 		"lengthSource": "osm",
 		"days": {
-			"min": 1,
-			"max": 1
+			"min": 5,
+			"max": 7
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			37.2778,
 			-3.1896,
@@ -8804,11 +8798,8 @@
 		"badges": [],
 		"lengthKm": 819,
 		"lengthSource": "official",
-		"days": {
-			"min": 33,
-			"max": 41
-		},
-		"daysSource": "estimate",
+		"days": null,
+		"daysSource": "unknown",
 		"bbox": [
 			43.6536,
 			38.9019,

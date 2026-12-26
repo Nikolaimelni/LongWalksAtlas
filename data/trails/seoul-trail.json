@@ -16,6 +16,7 @@
 	"countries": ["KR"],
 	"lengthKm": 156.5,
 	"days": null,
+	"highestPointM": 300,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://gil.seoul.go.kr/",

@@ -110,11 +110,18 @@
 		"prevPhoto": "Foto precedente",
 		"nextPhoto": "Foto successiva",
 		"photoN": "Foto {{n}} di {{total}}",
-		"daysEstimated": "Nessuna fonte indica i giorni a piedi, quindi sono calcolati dalla lunghezza, a {{pace}} al giorno."
+		"daysEstimated": "Nessuna fonte indica i giorni a piedi, quindi sono calcolati dalla lunghezza, a {{pace}} al giorno.",
+		"daysUnknown": "Nessuna fonte indica i giorni di cammino. Il percorso supera i {{height}}, dove è l'acclimatazione a dettare il ritmo, perciò l'atlante non li calcola dalla lunghezza.",
+		"stages": "Tappe e pernottamenti",
+		"stage": "Tappa",
+		"gpx": "Scarica il file GPX",
+		"gpxNote": "La traccia è la linea di OpenStreetMap, ODbL. Se non coincide con la segnaletica, segui la segnaletica."
 	},
 	"seo": {
 		"trailTitle": "{{title}}: mappa del percorso, {{km}}, {{days}}",
-		"trailDescription": "{{summary}} {{km}}, {{days}} a piedi."
+		"trailDescription": "{{summary}} {{km}}, {{days}} a piedi.",
+		"trailTitleNoDays": "{{title}}: mappa del percorso, {{km}}",
+		"trailDescriptionNoDays": "{{summary}} {{km}}."
 	},
 	"hub": {
 		"countryTitle": "Percorsi escursionistici a lunga percorrenza in {{country}}",

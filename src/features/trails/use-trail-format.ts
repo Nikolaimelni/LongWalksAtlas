@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import type { Lang } from "~/features/i18n/languages";
 import { useLang } from "~/features/i18n/use-lang";
 import regions from "~/generated/content/regions.json";
-import { kmPerDay } from "./day-estimate";
+import { estimateCeilingM, kmPerDay } from "./day-estimate";
 import type { DayRange, TrailFile, TrailSummary } from "./trail-schema";
 
 const monthIndex = {
@@ -55,19 +55,36 @@ export function trailFormat(t: TFunction, lang: Lang) {
 		unit: "kilometer",
 		maximumFractionDigits: 0,
 	});
+	const stageKmFormat = new Intl.NumberFormat(lang, {
+		style: "unit",
+		unit: "kilometer",
+		minimumFractionDigits: 1,
+		maximumFractionDigits: 1,
+	});
+	const metreFormat = new Intl.NumberFormat(lang, {
+		style: "unit",
+		unit: "meter",
+	});
 	const monthFormat = new Intl.DateTimeFormat(lang, { month: "long" });
 	const days = ({ min, max }: DayRange) =>
 		min === max
 			? t("trail.days", { count: max })
 			: t("trail.daysRange", { count: max, min });
+	const km = (value: number) => kmFormat.format(value);
+	const daysOf = (trail: Pick<TrailSummary, "days" | "daysSource">) => {
+		if (!trail.days) return null;
+		const text = days(trail.days);
+		return trail.daysSource === "estimate" ? `≈\u00a0${text}` : text;
+	};
 
 	return {
-		km: (value: number) => kmFormat.format(value),
+		km,
+		stageKm: (value: number) => stageKmFormat.format(value),
 		days,
-		daysOf: (trail: Pick<TrailSummary, "days" | "daysSource">) =>
-			trail.daysSource === "estimate"
-				? `≈\u00a0${days(trail.days)}`
-				: days(trail.days),
+		daysOf,
+		kmAndDays: (trail: TrailSummary) =>
+			[km(trail.lengthKm), daysOf(trail)].filter(Boolean).join(" · "),
+		estimateCeiling: metreFormat.format(estimateCeilingM),
 		pace: kmFormat.formatRange(kmPerDay.slow, kmPerDay.fast),
 		country,
 		countries: (codes: readonly string[]) => list.format(codes.map(country)),

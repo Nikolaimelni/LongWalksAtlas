@@ -51,7 +51,7 @@ export function trailJsonLd(input: Input): JsonLdNode[] {
 					unitCode: "KMT",
 				},
 				// An estimate from the length is said on the page, but it is not a fact.
-				...(summary.daysSource === "official"
+				...(summary.days && summary.daysSource === "official"
 					? [
 							{
 								"@type": "PropertyValue",

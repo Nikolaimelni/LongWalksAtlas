@@ -16,6 +16,7 @@
 	"countries": ["ES"],
 	"lengthKm": null,
 	"days": null,
+	"highestPointM": 1150,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.spain.info/en/route/silver-route/",

@@ -6,8 +6,8 @@
 	"type": "coastal",
 	"region": "europe",
 	"start": {
-		"name": "Porto Covo",
-		"coords": [-8.792, 37.852]
+		"name": "São Torpes",
+		"coords": [-8.8068, 37.9276]
 	},
 	"end": {
 		"name": "Lagos",
@@ -19,6 +19,46 @@
 		"min": 13,
 		"max": 13
 	},
+	"stages": [
+		{ "from": "São Torpes", "to": "Porto Covo", "km": 10.2, "minutes": 155 },
+		{
+			"from": "Porto Covo",
+			"to": "Vila Nova de Milfontes",
+			"km": 19.6,
+			"minutes": 315
+		},
+		{
+			"from": "Vila Nova de Milfontes",
+			"to": "Almograve",
+			"km": 14.6,
+			"minutes": 225
+		},
+		{
+			"from": "Almograve",
+			"to": "Zambujeira do Mar",
+			"km": 21.5,
+			"minutes": 350
+		},
+		{
+			"from": "Zambujeira do Mar",
+			"to": "Odeceixe",
+			"km": 18.7,
+			"minutes": 340
+		},
+		{ "from": "Odeceixe", "to": "Aljezur", "km": 22.6, "minutes": 350 },
+		{ "from": "Aljezur", "to": "Arrifana", "km": 17.1, "minutes": 286 },
+		{ "from": "Arrifana", "to": "Carrapateira", "km": 19.4, "minutes": 310 },
+		{
+			"from": "Carrapateira",
+			"to": "Vila do Bispo",
+			"km": 15.3,
+			"minutes": 258
+		},
+		{ "from": "Vila do Bispo", "to": "Sagres", "km": 20.2, "minutes": 318 },
+		{ "from": "Sagres", "to": "Salema", "km": 19.6, "minutes": 325 },
+		{ "from": "Salema", "to": "Luz", "km": 11.5, "minutes": 204 },
+		{ "from": "Luz", "to": "Lagos", "km": 10.9, "minutes": 205 }
+	],
 	"bestSeason": [
 		"sep",
 		"oct",
@@ -33,7 +73,13 @@
 	],
 	"badges": [],
 	"officialUrl": "https://rotavicentina.com/en/fishermens-trail/",
-	"sources": ["https://rotavicentina.com/en/fishermens-trail/"],
+	"sources": [
+		"https://rotavicentina.com/en/fishermens-trail/",
+		"https://rotavicentina.com/en/help-guide/",
+		"https://rotavicentina.com/en/transports/",
+		"https://www.outdooractive.com/en/route/long-distance-hiking/fishermen-s-trail/801867043/",
+		"https://stingynomads.com/fishermens-trail-cost/"
+	],
 	"photo": {
 		"commons": "File:Cruz Beach, Fishermen's Trail, Vila Nova de Milfontes Portugal julesvernex2.jpg"
 	},

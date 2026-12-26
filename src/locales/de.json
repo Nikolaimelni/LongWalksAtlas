@@ -104,11 +104,18 @@
 		"prevPhoto": "Vorheriges Foto",
 		"nextPhoto": "Nächstes Foto",
 		"photoN": "Foto {{n}} von {{total}}",
-		"daysEstimated": "Keine Quelle nennt die Zahl der Tage, daher ist sie aus der Länge bei {{pace}} pro Tag berechnet."
+		"daysEstimated": "Keine Quelle nennt die Zahl der Tage, daher ist sie aus der Länge bei {{pace}} pro Tag berechnet.",
+		"daysUnknown": "Keine Quelle nennt die Zahl der Tage. Der Weg führt über {{height}} hinaus, wo die Höhenanpassung das Tempo bestimmt, deshalb berechnet der Atlas sie nicht aus der Länge.",
+		"stages": "Etappen und Übernachtungsorte",
+		"stage": "Etappe",
+		"gpx": "GPX-Datei herunterladen",
+		"gpxNote": "Der Track folgt der Linie aus OpenStreetMap, ODbL. Weicht er von der Markierung ab, gilt die Markierung."
 	},
 	"seo": {
 		"trailTitle": "{{title}}: Routenkarte, {{km}}, {{days}}",
-		"trailDescription": "{{summary}} {{km}}, {{days}} zu Fuß."
+		"trailDescription": "{{summary}} {{km}}, {{days}} zu Fuß.",
+		"trailTitleNoDays": "{{title}}: Routenkarte, {{km}}",
+		"trailDescriptionNoDays": "{{summary}} {{km}}."
 	},
 	"hub": {
 		"countryTitle": "Fernwanderwege auf dem Land ({{country}})",

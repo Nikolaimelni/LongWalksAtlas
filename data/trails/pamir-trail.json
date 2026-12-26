@@ -16,6 +16,7 @@
 	"countries": ["TJ"],
 	"lengthKm": 1313,
 	"days": null,
+	"highestPointM": 5000,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.pamirtrail.org/",

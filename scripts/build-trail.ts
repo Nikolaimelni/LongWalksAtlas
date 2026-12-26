@@ -27,6 +27,7 @@ export function buildTrail(trail: TrailFile, lines: Position[][]) {
 	};
 	const osmKm = length(feature, { units: "kilometers" });
 	const lengthKm = trail.lengthKm ?? Math.round(osmKm);
+	const days = trail.days ?? estimateDays(lengthKm, trail.highestPointM);
 	const [west = 0, south = 0, east = 0, north = 0] = bbox(feature);
 
 	const summary: TrailSummary = {
@@ -41,8 +42,8 @@ export function buildTrail(trail: TrailFile, lines: Position[][]) {
 		badges: trail.badges,
 		lengthKm,
 		lengthSource: trail.lengthKm === null ? "osm" : "official",
-		days: trail.days ?? estimateDays(lengthKm),
-		daysSource: trail.days === null ? "estimate" : "official",
+		days,
+		daysSource: trail.days ? "official" : days ? "estimate" : "unknown",
 		bbox: [round(west, 4), round(south, 4), round(east, 4), round(north, 4)],
 		crosses: [],
 		nearby: [],

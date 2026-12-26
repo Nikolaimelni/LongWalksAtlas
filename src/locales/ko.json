@@ -98,11 +98,18 @@
 		"prevPhoto": "이전 사진",
 		"nextPhoto": "다음 사진",
 		"photoN": "사진 {{n}}/{{total}}",
-		"daysEstimated": "어느 자료에도 도보로 이동한 일수가 명시되어 있지 않으므로, 하루 이동 {{pace}}를 기준으로 일수를 계산해 냈습니다."
+		"daysEstimated": "어느 자료에도 도보로 이동한 일수가 명시되어 있지 않으므로, 하루 이동 {{pace}}를 기준으로 일수를 계산해 냈습니다.",
+		"daysUnknown": "도보 일수를 밝힌 자료가 없습니다. 이 트레일은 고도 적응이 속도를 좌우하는 {{height}} 위로 올라가므로, 아틀라스는 길이로 일수를 계산하지 않습니다.",
+		"stages": "구간과 숙박지",
+		"stage": "구간",
+		"gpx": "GPX 파일 내려받기",
+		"gpxNote": "트랙은 OpenStreetMap 선(ODbL)입니다. 현장 표지와 다르면 표지를 따르세요."
 	},
 	"seo": {
 		"trailTitle": "{{title}}: 경로 지도, {{km}}, {{days}}",
-		"trailDescription": "{{summary}} {{km}}, 도보로 {{days}}."
+		"trailDescription": "{{summary}} {{km}}, 도보로 {{days}}.",
+		"trailTitleNoDays": "{{title}}: 경로 지도, {{km}}",
+		"trailDescriptionNoDays": "{{summary}} {{km}}."
 	},
 	"hub": {
 		"countryTitle": "{{country}}의 장거리 하이킹 코스",

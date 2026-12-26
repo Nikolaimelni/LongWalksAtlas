@@ -153,6 +153,9 @@ describe("applyFilters", () => {
 	it("puts a 7 to 10 day trail in both the week and fortnight buckets", () => {
 		expect(slugs({ ...none, days: "week" })).toEqual(["short-coast", "alps"]);
 		expect(slugs({ ...none, days: "fortnight" })).toEqual(["alps"]);
+		const high = trail("high", { days: null, daysSource: "unknown" });
+		expect(applyFilters([high], none)).toEqual([high]);
+		expect(applyFilters([high], { ...none, days: "week" })).toEqual([]);
 	});
 
 	it("treats a bucket's upper edge as open-ended for the last one", () => {

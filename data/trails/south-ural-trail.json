@@ -16,6 +16,7 @@
 	"countries": ["RU"],
 	"lengthKm": 500,
 	"days": null,
+	"highestPointM": 1560,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://suraltrail.ru/",

@@ -15,11 +15,17 @@
 	},
 	"countries": ["TZ"],
 	"lengthKm": null,
-	"days": null,
+	"days": {
+		"min": 6,
+		"max": 7
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://tanzaniaparks.go.tz/kilimanjaro/visitor-guide",
-	"sources": ["https://tanzaniaparks.go.tz/kilimanjaro/visitor-guide"],
+	"sources": [
+		"https://tanzaniaparks.go.tz/kilimanjaro/visitor-guide",
+		"https://www.responsibletravel.com/holidays/kilimanjaro/travel-guide/kilimanjaro-routes"
+	],
 	"photo": {
 		"commons": "File:Rainbow and Barranco wall, Barranco camp, Kilimanjaro region, Tanzania.jpg"
 	},

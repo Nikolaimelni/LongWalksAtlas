@@ -16,6 +16,7 @@
 	"countries": ["JP"],
 	"lengthKm": 1200,
 	"days": null,
+	"highestPointM": 900,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://shikokuhenro.jp/en/about-en/",

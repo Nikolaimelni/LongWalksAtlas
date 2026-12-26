@@ -16,6 +16,7 @@
 	"countries": ["US"],
 	"lengthKm": 2414,
 	"days": null,
+	"highestPointM": 90,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://home.nps.gov/thingstodo/florida-national-scenic-trail.htm",

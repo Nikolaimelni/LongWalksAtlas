@@ -16,6 +16,7 @@
 	"countries": ["RU"],
 	"lengthKm": null,
 	"days": null,
+	"highestPointM": 1560,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://greaturaltrail.ru/",

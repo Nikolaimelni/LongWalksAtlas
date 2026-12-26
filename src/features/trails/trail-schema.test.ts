@@ -31,7 +31,29 @@ describe("trailFileSchema", () => {
 	});
 
 	it("allows the numbers to be unknown yet", () => {
-		expect(issuesFor({ ...valid, lengthKm: null, days: null })).toEqual([]);
+		expect(
+			issuesFor({ ...valid, lengthKm: null, days: null, highestPointM: 2520 }),
+		).toEqual([]);
+	});
+
+	it("wants the height of a trail whose days no source gives", () => {
+		expect(issuesFor({ ...valid, days: null })).toEqual(["highestPointM"]);
+	});
+
+	it("wants stages that join up from start to end", () => {
+		const stage = (from: string, to: string) => ({
+			from,
+			to,
+			km: 12,
+			minutes: 240,
+		});
+		const out = stage("Les Houches", "Courmayeur");
+		const back = stage("Courmayeur", "Les Houches");
+		expect(issuesFor({ ...valid, stages: [out, back] })).toEqual([]);
+		expect(issuesFor({ ...valid, stages: [out] })).toEqual(["stages"]);
+		expect(
+			issuesFor({ ...valid, stages: [out, stage("Champex", "Les Houches")] }),
+		).toEqual(["stages"]);
 	});
 
 	it("rejects an unknown key instead of dropping it", () => {

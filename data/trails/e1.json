@@ -16,6 +16,7 @@
 	"countries": ["NO", "FI", "SE", "DK", "DE", "CH", "IT"],
 	"lengthKm": 7114,
 	"days": null,
+	"highestPointM": 2110,
 	"bestSeason": ["jun", "jul", "aug", "sep"],
 	"badges": [],
 	"officialUrl": "https://www.era-ewv-ferp.org/e-paths/e1/",

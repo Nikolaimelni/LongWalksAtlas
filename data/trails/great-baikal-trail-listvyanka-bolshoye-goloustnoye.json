@@ -16,6 +16,7 @@
 	"countries": ["RU"],
 	"lengthKm": 55,
 	"days": null,
+	"highestPointM": 880,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://greatbaikaltrail.org/trails",

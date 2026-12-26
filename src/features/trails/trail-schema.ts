@@ -57,6 +57,13 @@ const photoRef = z.strictObject({
 	commons: z.string().regex(/^File:.+\.(jpe?g|png|tiff?|webp)$/i),
 });
 
+const stage = z.strictObject({
+	from: z.string().min(1),
+	to: z.string().min(1),
+	km: z.number().positive(),
+	minutes: z.int().positive(),
+});
+
 // The fields of a trail file, without the checks across fields: Zod will not pick()
 // from a schema that carries refinements, and the summary below picks from this.
 const trailFields = z.strictObject({
@@ -69,6 +76,8 @@ const trailFields = z.strictObject({
 	countries: z.array(z.string().regex(/^[A-Z]{2}$/)).min(1),
 	lengthKm: z.number().positive().nullable(),
 	days: dayRange.nullable(),
+	highestPointM: z.int().optional(),
+	stages: z.array(stage).default([]),
 	bestSeason: z.array(z.enum(months)),
 	badges: z.array(z.enum(["coe-cultural-route", "unesco"])),
 	officialUrl: z.url({ protocol: /^https$/ }),
@@ -94,7 +103,27 @@ export const trailFileSchema = trailFields
 	.refine((t) => inRegion(t.end.coords, t.region), {
 		path: ["end", "coords"],
 		message: "outside the trail's region; is it [lng, lat]?",
+	})
+	.refine((t) => t.days !== null || t.highestPointM !== undefined, {
+		path: ["highestPointM"],
+		message: "needed when no source gives the days",
+	})
+	.refine((t) => stagesJoinUp(t.stages, t.start.name, t.end.name), {
+		path: ["stages"],
+		message: "must run from the start to the end without a break",
 	});
+
+function stagesJoinUp(
+	stages: readonly TrailStage[],
+	start: string,
+	end: string,
+): boolean {
+	return (
+		stages.length === 0 ||
+		(stages.at(-1)?.to === end &&
+			stages.every((s, i) => s.from === (i ? stages[i - 1]?.to : start)))
+	);
+}
 
 function inRegion(
 	[lng, lat]: [number, number],
@@ -105,6 +134,7 @@ function inRegion(
 }
 
 export type TrailFile = z.infer<typeof trailFileSchema>;
+export type TrailStage = z.infer<typeof stage>;
 export type TrailType = TrailFile["type"];
 export type DayRange = NonNullable<TrailFile["days"]>;
 
@@ -125,9 +155,9 @@ export const trailSummarySchema = trailFields
 	.extend({
 		lengthKm: z.number().positive(),
 		lengthSource: z.enum(["official", "osm"]),
-		days: dayRange,
+		days: dayRange.nullable(),
 		// "estimate" when no source gives the days and they come from the length.
-		daysSource: z.enum(["official", "estimate"]),
+		daysSource: z.enum(["official", "estimate", "unknown"]),
 		bbox: z.tuple([z.number(), z.number(), z.number(), z.number()]),
 		crosses: z.array(z.string()),
 		nearby: z.array(z.string()),

@@ -110,11 +110,18 @@
 		"prevPhoto": "Foto anterior",
 		"nextPhoto": "Foto siguiente",
 		"photoN": "Foto {{n}} de {{total}}",
-		"daysEstimated": "Ninguna fuente indica los días a pie, así que se calculan a partir de la longitud, a {{pace}} por día."
+		"daysEstimated": "Ninguna fuente indica los días a pie, así que se calculan a partir de la longitud, a {{pace}} por día.",
+		"daysUnknown": "Ninguna fuente indica los días a pie. La ruta supera los {{height}}, donde la aclimatación marca el ritmo, así que el atlas no los calcula a partir de la longitud.",
+		"stages": "Etapas y lugares para dormir",
+		"stage": "Etapa",
+		"gpx": "Descargar el archivo GPX",
+		"gpxNote": "El track es la línea de OpenStreetMap, ODbL. Si no coincide con las señales, siga las señales."
 	},
 	"seo": {
 		"trailTitle": "{{title}}: mapa de la ruta, {{km}}, {{days}}",
-		"trailDescription": "{{summary}} {{km}}, {{days}} a pie."
+		"trailDescription": "{{summary}} {{km}}, {{days}} a pie.",
+		"trailTitleNoDays": "{{title}}: mapa de la ruta, {{km}}",
+		"trailDescriptionNoDays": "{{summary}} {{km}}."
 	},
 	"hub": {
 		"countryTitle": "Rutas de senderismo de larga distancia en el {{country}}",

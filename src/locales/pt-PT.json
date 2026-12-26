@@ -110,11 +110,18 @@
 		"prevPhoto": "Fotografia anterior",
 		"nextPhoto": "Fotografia seguinte",
 		"photoN": "Fotografia {{n}} de {{total}}",
-		"daysEstimated": "Nenhuma fonte indica os dias a pé, por isso foram calculados a partir do comprimento, a {{pace}} por dia."
+		"daysEstimated": "Nenhuma fonte indica os dias a pé, por isso foram calculados a partir do comprimento, a {{pace}} por dia.",
+		"daysUnknown": "Nenhuma fonte indica os dias a pé. O percurso ultrapassa os {{height}}, onde é a aclimatação que dita o ritmo, por isso o atlas não os calcula a partir do comprimento.",
+		"stages": "Etapas e locais para dormir",
+		"stage": "Etapa",
+		"gpx": "Descarregar o ficheiro GPX",
+		"gpxNote": "O trajeto é a linha do OpenStreetMap, ODbL. Se não coincidir com a sinalização, siga a sinalização."
 	},
 	"seo": {
-		"trailTitle": "{{title}}m: mapa do percurso, {{km}}, {{days}}",
-		"trailDescription": "{{summary}} {{km}}, {{days}} a pé."
+		"trailTitle": "{{title}}: mapa do percurso, {{km}}, {{days}}",
+		"trailDescription": "{{summary}} {{km}}, {{days}} a pé.",
+		"trailTitleNoDays": "{{title}}: mapa do percurso, {{km}}",
+		"trailDescriptionNoDays": "{{summary}} {{km}}."
 	},
 	"hub": {
 		"countryTitle": "Percursos de caminhada de longa distância no {{country}}",

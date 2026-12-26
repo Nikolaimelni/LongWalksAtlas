@@ -16,6 +16,7 @@
 	"countries": ["US"],
 	"lengthKm": 150,
 	"days": null,
+	"highestPointM": 2070,
 	"bestSeason": ["jul", "aug", "sep"],
 	"badges": [],
 	"officialUrl": "https://www.nps.gov/mora/planyourvisit/the-wonderland-trail.htm",

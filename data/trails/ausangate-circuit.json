@@ -15,7 +15,10 @@
 	},
 	"countries": ["PE"],
 	"lengthKm": null,
-	"days": null,
+	"days": {
+		"min": 6,
+		"max": 6
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.peru.travel/es/inspirate/4-rutas-para-hacer-trekking-en-cusco",

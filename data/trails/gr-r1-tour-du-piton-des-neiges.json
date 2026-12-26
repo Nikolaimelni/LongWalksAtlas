@@ -16,6 +16,7 @@
 	"countries": ["RE"],
 	"lengthKm": 58.9,
 	"days": null,
+	"highestPointM": 2480,
 	"bestSeason": ["may", "jun", "jul", "aug", "sep", "oct", "nov"],
 	"badges": [],
 	"officialUrl": "https://www.mongr.fr/trouver-prochaine-randonnee/itineraire/gr-r1-tour-du-piton-des-neiges",

@@ -110,11 +110,18 @@
 		"prevPhoto": "Photo précédente",
 		"nextPhoto": "Photo suivante",
 		"photoN": "Photo {{n}} sur {{total}}",
-		"daysEstimated": "Aucune source ne donne le nombre de jours : il est calculé à partir de la longueur, à raison de {{pace}} par jour."
+		"daysEstimated": "Aucune source ne donne le nombre de jours : il est calculé à partir de la longueur, à raison de {{pace}} par jour.",
+		"daysUnknown": "Aucune source n'indique le nombre de jours. L'itinéraire dépasse {{height}} d'altitude, où l'acclimatation impose le rythme : l'atlas ne le calcule donc pas à partir de la longueur.",
+		"stages": "Étapes et lieux d'hébergement",
+		"stage": "Étape",
+		"gpx": "Télécharger le fichier GPX",
+		"gpxNote": "La trace est la ligne d'OpenStreetMap, ODbL. Si elle s'écarte du balisage, suivez le balisage."
 	},
 	"seo": {
 		"trailTitle": "{{title}} : carte de l'itinéraire, {{km}}, {{days}}",
-		"trailDescription": "{{summary}} {{km}}, {{days}} de marche."
+		"trailDescription": "{{summary}} {{km}}, {{days}} de marche.",
+		"trailTitleNoDays": "{{title}} : carte de l'itinéraire, {{km}}",
+		"trailDescriptionNoDays": "{{summary}} {{km}}."
 	},
 	"hub": {
 		"countryTitle": "Sentiers de grande randonnée à la {{country}}",

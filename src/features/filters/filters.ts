@@ -111,7 +111,8 @@ export function applyFilters(
 			(!filters.length ||
 				inBucket(t.lengthKm, lengthBuckets[filters.length])) &&
 			(!filters.days ||
-				overlaps([t.days.min, t.days.max], dayBuckets[filters.days])),
+				(t.days !== null &&
+					overlaps([t.days.min, t.days.max], dayBuckets[filters.days]))),
 	);
 }
 
