@@ -104,6 +104,7 @@
 		"prevPhoto": "Vorheriges Foto",
 		"nextPhoto": "Nächstes Foto",
 		"photoN": "Foto {{n}} von {{total}}",
+		"daysCoverReturn": "Die Länge gilt für eine Richtung, die Tage schließen den Rückweg ein.",
 		"daysEstimated": "Keine Quelle nennt die Zahl der Tage, daher ist sie aus der Länge bei {{pace}} pro Tag berechnet.",
 		"daysUnknown": "Keine Quelle nennt die Zahl der Tage. Der Weg führt über {{height}} hinaus, wo die Höhenanpassung das Tempo bestimmt, deshalb berechnet der Atlas sie nicht aus der Länge.",
 		"stages": "Etappen und Übernachtungsorte",

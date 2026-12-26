@@ -15,12 +15,17 @@
 	},
 	"countries": ["US"],
 	"lengthKm": 438,
-	"days": null,
-	"highestPointM": 1290,
+	"days": {
+		"min": 20,
+		"max": 30
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.greenmountainclub.org/the-long-trail/",
-	"sources": ["https://www.greenmountainclub.org/the-long-trail/"],
+	"sources": [
+		"https://www.greenmountainclub.org/the-long-trail/",
+		"https://www.greenmountainclub.org/hiking/thru-hike-long-trail-vermont/"
+	],
 	"photo": {
 		"commons": "File:2017-09-11 12 52 30 View south-southwest from the Long Trail just north of its junction with the Halfway House Trail between the Nose and the Chin of Mount Mansfield within Mount Mansfield State Forest in Stowe, Lamoille County, Vermont.jpg"
 	},

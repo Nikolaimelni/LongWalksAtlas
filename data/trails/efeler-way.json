@@ -15,12 +15,17 @@
 	},
 	"countries": ["TR"],
 	"lengthKm": 500,
-	"days": null,
-	"highestPointM": 2110,
+	"days": {
+		"min": 27,
+		"max": 30
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.efeleryolu.com/",
-	"sources": ["https://www.efeleryolu.com/"],
+	"sources": [
+		"https://www.efeleryolu.com/",
+		"https://www.hurriyetdailynews.com/opinion/aylin-oney-tan/off-the-beaten-path-efeler-way-210619"
+	],
 	"photo": {
 		"commons": "File:Şirince - panoramio (1).jpg"
 	},

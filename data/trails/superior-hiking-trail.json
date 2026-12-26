@@ -15,14 +15,17 @@
 	},
 	"countries": ["US"],
 	"lengthKm": 483,
-	"days": null,
-	"highestPointM": 560,
+	"days": {
+		"min": 14,
+		"max": 28
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://superiorhiking.org/",
 	"sources": [
 		"https://superiorhiking.org/",
-		"https://www.fs.usda.gov/r09/superior/recreation/groups/superior-hiking-trail"
+		"https://www.fs.usda.gov/r09/superior/recreation/groups/superior-hiking-trail",
+		"https://superiorhiking.org/thru-hiking/"
 	],
 	"photo": {
 		"commons": "File:Lake Agnes on The Superior Hiking Trail in Lutsen, Minnesota.jpg"

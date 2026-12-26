@@ -15,8 +15,10 @@
 	},
 	"countries": ["RO"],
 	"lengthKm": 1600,
-	"days": null,
-	"highestPointM": 1310,
+	"days": {
+		"min": 85,
+		"max": 85
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.viatransilvanica.com/en",

@@ -15,12 +15,17 @@
 	},
 	"countries": ["PG"],
 	"lengthKm": 96,
-	"days": null,
-	"highestPointM": 2230,
+	"days": {
+		"min": 6,
+		"max": 12
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.kokodatrackauthority.org/",
-	"sources": ["https://www.kokodatrackauthority.org/"],
+	"sources": [
+		"https://www.kokodatrackauthority.org/",
+		"https://papuanewguinea.travel/trekking/kokoda-trail/"
+	],
 	"photo": {
 		"commons": "File:Kokoda track Papua New Guinea.JPG"
 	},

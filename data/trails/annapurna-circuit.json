@@ -14,7 +14,7 @@
 		"coords": [83.7678, 28.2965]
 	},
 	"countries": ["NP"],
-	"lengthKm": 250,
+	"lengthKm": 230,
 	"days": {
 		"min": 21,
 		"max": 21
@@ -22,7 +22,10 @@
 	"bestSeason": ["mar", "apr", "may", "sep", "oct", "nov"],
 	"badges": [],
 	"officialUrl": "https://trade.ntb.gov.np/tourist-destination/annapurna-region/",
-	"sources": ["https://trade.ntb.gov.np/tourist-destination/annapurna-region/"],
+	"sources": [
+		"https://trade.ntb.gov.np/tourist-destination/annapurna-region/",
+		"https://followalice.com/knowledge/annapurna-circuit-length"
+	],
 	"photo": {
 		"commons": "File:Thorong La 2, Himalaya, Nepal.jpg"
 	},

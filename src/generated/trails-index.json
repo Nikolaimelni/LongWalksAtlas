@@ -476,10 +476,10 @@
 		"lengthKm": 500,
 		"lengthSource": "official",
 		"days": {
-			"min": 20,
-			"max": 25
+			"min": 21,
+			"max": 30
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			58.1343,
 			53.5616,
@@ -570,11 +570,11 @@
 		],
 		"bestSeason": [],
 		"badges": [],
-		"lengthKm": 869,
+		"lengthKm": 880.3,
 		"lengthSource": "official",
 		"days": {
 			"min": 35,
-			"max": 43
+			"max": 44
 		},
 		"daysSource": "estimate",
 		"bbox": [
@@ -622,10 +622,10 @@
 		"lengthKm": 750,
 		"lengthSource": "official",
 		"days": {
-			"min": 30,
-			"max": 38
+			"min": 43,
+			"max": 43
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			12.7457,
 			45.5601,
@@ -813,7 +813,7 @@
 			"nov"
 		],
 		"badges": [],
-		"lengthKm": 250,
+		"lengthKm": 230,
 		"lengthSource": "official",
 		"days": {
 			"min": 21,
@@ -858,10 +858,10 @@
 		"lengthKm": 3537,
 		"lengthSource": "official",
 		"days": {
-			"min": 141,
-			"max": 177
+			"min": 150,
+			"max": 210
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-84.1988,
 			34.6268,
@@ -996,10 +996,10 @@
 		"lengthKm": 463,
 		"lengthSource": "official",
 		"days": {
-			"min": 19,
-			"max": 23
+			"min": 21,
+			"max": 28
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-84.5292,
 			34.6268,
@@ -1187,9 +1187,9 @@
 		"lengthSource": "official",
 		"days": {
 			"min": 25,
-			"max": 31
+			"max": 26
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-9.1336,
 			38.7095,
@@ -1278,9 +1278,9 @@
 		"lengthSource": "official",
 		"days": {
 			"min": 5,
-			"max": 6
+			"max": 5
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-9.2721,
 			42.8751,
@@ -1333,10 +1333,10 @@
 		"lengthKm": 825,
 		"lengthSource": "official",
 		"days": {
-			"min": 33,
-			"max": 41
+			"min": 35,
+			"max": 35
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-8.1609,
 			42.9277,
@@ -1437,10 +1437,10 @@
 		"lengthKm": 768,
 		"lengthSource": "osm",
 		"days": {
-			"min": 31,
-			"max": 38
+			"min": 32,
+			"max": 32
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-8.5446,
 			42.2583,
@@ -1535,10 +1535,10 @@
 		"lengthKm": 112.4,
 		"lengthSource": "official",
 		"days": {
-			"min": 4,
+			"min": 5,
 			"max": 6
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-8.5446,
 			42.8811,
@@ -1627,10 +1627,10 @@
 		"lengthKm": 500.8,
 		"lengthSource": "official",
 		"days": {
-			"min": 20,
-			"max": 25
+			"min": 21,
+			"max": 21
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			23.2646,
 			54.1084,
@@ -1673,10 +1673,10 @@
 		"lengthKm": 93,
 		"lengthSource": "official",
 		"days": {
-			"min": 4,
+			"min": 5,
 			"max": 5
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-16.6965,
 			28.0981,
@@ -1715,10 +1715,10 @@
 		"lengthKm": 153,
 		"lengthSource": "official",
 		"days": {
-			"min": 6,
-			"max": 8
+			"min": 9,
+			"max": 9
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-14.5076,
 			28.0468,
@@ -1759,10 +1759,10 @@
 		"lengthKm": 71,
 		"lengthSource": "official",
 		"days": {
-			"min": 3,
-			"max": 4
+			"min": 5,
+			"max": 5
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-13.8304,
 			28.8636,
@@ -1803,10 +1803,10 @@
 		"lengthKm": 247,
 		"lengthSource": "osm",
 		"days": {
-			"min": 10,
-			"max": 12
+			"min": 14,
+			"max": 16
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			26.5718,
 			48.6781,
@@ -1852,10 +1852,10 @@
 		"lengthKm": 325,
 		"lengthSource": "official",
 		"days": {
-			"min": 13,
-			"max": 16
+			"min": 14,
+			"max": 14
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-8.0168,
 			42.9144,
@@ -2038,10 +2038,10 @@
 		"lengthKm": 53,
 		"lengthSource": "official",
 		"days": {
-			"min": 2,
-			"max": 3
+			"min": 3,
+			"max": 5
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-135.3466,
 			59.5119,
@@ -2476,10 +2476,10 @@
 		"lengthKm": 470,
 		"lengthSource": "official",
 		"days": {
-			"min": 19,
-			"max": 24
+			"min": 27,
+			"max": 30
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			35.583,
 			33.5017,
@@ -2625,10 +2625,10 @@
 		"lengthKm": 336,
 		"lengthSource": "official",
 		"days": {
-			"min": 13,
+			"min": 12,
 			"max": 17
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-52.9843,
 			46.8609,
@@ -2667,10 +2667,10 @@
 		"lengthKm": 500,
 		"lengthSource": "official",
 		"days": {
-			"min": 20,
-			"max": 25
+			"min": 27,
+			"max": 30
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			27.3294,
 			37.8849,
@@ -2801,7 +2801,7 @@
 			"min": 4,
 			"max": 5
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			17.4901,
 			-27.9162,
@@ -2837,13 +2837,13 @@
 		],
 		"bestSeason": [],
 		"badges": [],
-		"lengthKm": 2414,
+		"lengthKm": 2072,
 		"lengthSource": "official",
 		"days": {
-			"min": 97,
-			"max": 121
+			"min": 60,
+			"max": 90
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-87.2874,
 			25.8572,
@@ -2883,9 +2883,9 @@
 		"lengthSource": "official",
 		"days": {
 			"min": 5,
-			"max": 6
+			"max": 10
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-83.1305,
 			34.8653,
@@ -3053,7 +3053,7 @@
 		],
 		"bestSeason": [],
 		"badges": [],
-		"lengthKm": 105,
+		"lengthKm": 93,
 		"lengthSource": "official",
 		"days": {
 			"min": 4,
@@ -3151,10 +3151,10 @@
 		"lengthKm": 800,
 		"lengthSource": "official",
 		"days": {
-			"min": 32,
-			"max": 40
+			"min": 46,
+			"max": 46
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-1.8019,
 			42.2927,
@@ -3255,10 +3255,10 @@
 		"lengthKm": 58.9,
 		"lengthSource": "official",
 		"days": {
-			"min": 2,
-			"max": 3
+			"min": 4,
+			"max": 6
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			55.4235,
 			-21.1271,
@@ -3393,10 +3393,10 @@
 		"lengthKm": 1095,
 		"lengthSource": "official",
 		"days": {
-			"min": 44,
-			"max": 55
+			"min": 36,
+			"max": 68
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-120.4201,
 			49.0004,
@@ -3479,10 +3479,10 @@
 		"lengthKm": 262,
 		"lengthSource": "official",
 		"days": {
-			"min": 10,
-			"max": 13
+			"min": 14,
+			"max": 14
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			140.9571,
 			-38.4315,
@@ -3614,11 +3614,11 @@
 		],
 		"bestSeason": [],
 		"badges": [],
-		"lengthKm": 50,
+		"lengthKm": 47.7,
 		"lengthSource": "official",
 		"days": {
 			"min": 2,
-			"max": 3
+			"max": 2
 		},
 		"daysSource": "estimate",
 		"bbox": [
@@ -3745,13 +3745,13 @@
 		"badges": [
 			"unesco"
 		],
-		"lengthKm": 128.6,
+		"lengthKm": 135,
 		"lengthSource": "official",
 		"days": {
-			"min": 5,
-			"max": 6
+			"min": 7,
+			"max": 9
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			17.9467,
 			62.7865,
@@ -3787,7 +3787,7 @@
 		],
 		"bestSeason": [],
 		"badges": [],
-		"lengthKm": 52.6,
+		"lengthKm": 56,
 		"lengthSource": "official",
 		"days": {
 			"min": 4,
@@ -3981,10 +3981,10 @@
 		"lengthKm": 270,
 		"lengthSource": "official",
 		"days": {
-			"min": 11,
-			"max": 14
+			"min": 16,
+			"max": 16
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			13.4887,
 			46.1502,
@@ -4029,10 +4029,10 @@
 		"lengthKm": 720,
 		"lengthSource": "official",
 		"days": {
-			"min": 29,
-			"max": 36
+			"min": 30,
+			"max": 30
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			12.7071,
 			46.1768,
@@ -4355,10 +4355,10 @@
 		"lengthKm": 96,
 		"lengthSource": "official",
 		"days": {
-			"min": 4,
-			"max": 5
+			"min": 6,
+			"max": 12
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			147.4947,
 			-9.3603,
@@ -4499,10 +4499,10 @@
 		"lengthKm": 450,
 		"lengthSource": "official",
 		"days": {
-			"min": 18,
-			"max": 23
+			"min": 28,
+			"max": 35
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			15.0953,
 			65.8357,
@@ -4540,7 +4540,7 @@
 		],
 		"bestSeason": [],
 		"badges": [],
-		"lengthKm": 44.2,
+		"lengthKm": 46,
 		"lengthSource": "official",
 		"days": {
 			"min": 3,
@@ -4585,10 +4585,10 @@
 		"lengthKm": 230,
 		"lengthSource": "official",
 		"days": {
-			"min": 9,
-			"max": 12
+			"min": 14,
+			"max": 20
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			132.5225,
 			-23.7742,
@@ -4865,10 +4865,10 @@
 		"lengthKm": 1400,
 		"lengthSource": "official",
 		"days": {
-			"min": 56,
-			"max": 70
+			"min": 42,
+			"max": 56
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-5.3198,
 			51.3813,
@@ -4911,10 +4911,10 @@
 		"lengthKm": 438,
 		"lengthSource": "official",
 		"days": {
-			"min": 18,
-			"max": 22
+			"min": 20,
+			"max": 30
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-73.1555,
 			42.7438,
@@ -5003,10 +5003,10 @@
 		"lengthKm": 116,
 		"lengthSource": "official",
 		"days": {
-			"min": 5,
-			"max": 6
+			"min": 8,
+			"max": 8
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			13.9443,
 			50.8828,
@@ -5293,10 +5293,10 @@
 		"lengthKm": 222,
 		"lengthSource": "official",
 		"days": {
-			"min": 9,
+			"min": 8,
 			"max": 11
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-74.6267,
 			43.2042,
@@ -5389,10 +5389,10 @@
 		"lengthKm": 285,
 		"lengthSource": "official",
 		"days": {
-			"min": 11,
+			"min": 12,
 			"max": 14
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-3.4049,
 			51.6421,
@@ -6252,10 +6252,10 @@
 		"lengthKm": 170,
 		"lengthSource": "official",
 		"days": {
-			"min": 7,
-			"max": 9
+			"min": 4,
+			"max": 8
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			10.225,
 			50.4005,
@@ -6294,10 +6294,10 @@
 		"lengthKm": 325,
 		"lengthSource": "official",
 		"days": {
-			"min": 13,
+			"min": 9,
 			"max": 16
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-76.6453,
 			44.2311,
@@ -6656,8 +6656,8 @@
 			"jul"
 		],
 		"badges": [],
-		"lengthKm": 17,
-		"lengthSource": "osm",
+		"lengthKm": 58,
+		"lengthSource": "official",
 		"days": {
 			"min": 7,
 			"max": 7
@@ -6752,9 +6752,9 @@
 		"lengthSource": "official",
 		"days": {
 			"min": 3,
-			"max": 3
+			"max": 4
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			35.2801,
 			32.704,
@@ -6797,10 +6797,10 @@
 		"lengthKm": 127,
 		"lengthSource": "official",
 		"days": {
-			"min": 5,
-			"max": 6
+			"min": 7,
+			"max": 10
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-6.6484,
 			52.6954,
@@ -7059,7 +7059,7 @@
 		],
 		"bestSeason": [],
 		"badges": [],
-		"lengthKm": 65,
+		"lengthKm": 66,
 		"lengthSource": "official",
 		"days": {
 			"min": 5,
@@ -7163,10 +7163,10 @@
 		"lengthKm": 180,
 		"lengthSource": "official",
 		"days": {
-			"min": 7,
-			"max": 9
+			"min": 10,
+			"max": 12
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-124.843,
 			49.7829,
@@ -7205,10 +7205,10 @@
 		"lengthKm": 483,
 		"lengthSource": "official",
 		"days": {
-			"min": 19,
-			"max": 24
+			"min": 14,
+			"max": 28
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-92.2676,
 			46.6679,
@@ -7293,10 +7293,10 @@
 		"lengthKm": 164,
 		"lengthSource": "official",
 		"days": {
-			"min": 7,
-			"max": 8
+			"min": 5,
+			"max": 9
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			19.1286,
 			50.1214,
@@ -7376,13 +7376,13 @@
 		],
 		"bestSeason": [],
 		"badges": [],
-		"lengthKm": 58,
-		"lengthSource": "osm",
+		"lengthKm": 72,
+		"lengthSource": "official",
 		"days": {
-			"min": 2,
-			"max": 3
+			"min": 4,
+			"max": 7
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			19.9097,
 			49.1196,
@@ -7476,9 +7476,9 @@
 		"lengthSource": "official",
 		"days": {
 			"min": 120,
-			"max": 150
+			"max": 180
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			167.7671,
 			-46.6254,
@@ -7528,10 +7528,10 @@
 		"lengthKm": 300,
 		"lengthSource": "official",
 		"days": {
-			"min": 12,
-			"max": 15
+			"min": 22,
+			"max": 22
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			80.6021,
 			6.7646,
@@ -7994,13 +7994,13 @@
 		],
 		"bestSeason": [],
 		"badges": [],
-		"lengthKm": 46.5,
+		"lengthKm": 81,
 		"lengthSource": "official",
 		"days": {
-			"min": 2,
-			"max": 2
+			"min": 5,
+			"max": 6
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-71.996,
 			-39.5746,
@@ -8317,10 +8317,10 @@
 		"lengthKm": 706,
 		"lengthSource": "osm",
 		"days": {
-			"min": 28,
-			"max": 35
+			"min": 27,
+			"max": 27
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			-6.4746,
 			37.3851,
@@ -8412,10 +8412,10 @@
 		"lengthKm": 3200,
 		"lengthSource": "official",
 		"days": {
-			"min": 128,
-			"max": 160
+			"min": 130,
+			"max": 150
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			1.0821,
 			39.7986,
@@ -8518,10 +8518,10 @@
 		"lengthKm": 1600,
 		"lengthSource": "official",
 		"days": {
-			"min": 64,
-			"max": 80
+			"min": 85,
+			"max": 85
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			21.89,
 			44.624,
@@ -8665,10 +8665,10 @@
 		"lengthKm": 285,
 		"lengthSource": "official",
 		"days": {
-			"min": 11,
-			"max": 14
+			"min": 12,
+			"max": 13
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			7.6047,
 			47.5674,
@@ -8838,10 +8838,10 @@
 		"lengthKm": 1100,
 		"lengthSource": "official",
 		"days": {
-			"min": 44,
-			"max": 55
+			"min": 45,
+			"max": 60
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			34.7389,
 			29.5099,
@@ -9103,10 +9103,10 @@
 		"lengthKm": 1200,
 		"lengthSource": "official",
 		"days": {
-			"min": 48,
+			"min": 40,
 			"max": 60
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			132.4962,
 			32.7242,
@@ -9192,10 +9192,10 @@
 		"lengthKm": 36,
 		"lengthSource": "official",
 		"days": {
-			"min": 1,
+			"min": 2,
 			"max": 2
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			135.5036,
 			33.7753,
@@ -9233,13 +9233,13 @@
 		],
 		"bestSeason": [],
 		"badges": [],
-		"lengthKm": 72,
+		"lengthKm": 70,
 		"lengthSource": "official",
 		"days": {
-			"min": 3,
+			"min": 4,
 			"max": 4
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			135.5854,
 			33.8553,
@@ -9327,10 +9327,10 @@
 		"lengthKm": 1797,
 		"lengthSource": "official",
 		"days": {
-			"min": 72,
-			"max": 90
+			"min": 160,
+			"max": 160
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			138.7363,
 			35.1144,
@@ -9379,10 +9379,10 @@
 		"lengthKm": 80,
 		"lengthSource": "official",
 		"days": {
-			"min": 3,
+			"min": 4,
 			"max": 4
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			135.7644,
 			35.3156,
@@ -9472,7 +9472,7 @@
 			"min": 4,
 			"max": 5
 		},
-		"daysSource": "estimate",
+		"daysSource": "official",
 		"bbox": [
 			113.9779,
 			22.3479,

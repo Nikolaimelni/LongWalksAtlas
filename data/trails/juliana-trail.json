@@ -15,8 +15,10 @@
 	},
 	"countries": ["SI"],
 	"lengthKm": 270,
-	"days": null,
-	"highestPointM": 1320,
+	"days": {
+		"min": 16,
+		"max": 16
+	},
 	"bestSeason": ["mar", "apr", "may", "jun", "jul", "aug", "sep", "oct"],
 	"badges": [],
 	"officialUrl": "https://www.soca-valley.com/en/summer/hiking/juliana-trail/",

@@ -15,12 +15,17 @@
 	},
 	"countries": ["CA"],
 	"lengthKm": 1095,
-	"days": null,
-	"highestPointM": 2570,
+	"days": {
+		"min": 36,
+		"max": 68
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://greatdividetrail.com/",
-	"sources": ["https://greatdividetrail.com/"],
+	"sources": [
+		"https://greatdividetrail.com/",
+		"https://greatdividetrail.com/go-hiking/trip-planning-resources/itineraries/"
+	],
 	"photo": {
 		"commons": "File:Floe Lake, British Columbia, Canada.jpg"
 	},

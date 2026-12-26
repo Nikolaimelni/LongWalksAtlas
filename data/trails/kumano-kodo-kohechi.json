@@ -14,9 +14,11 @@
 		"coords": [135.7739, 33.84]
 	},
 	"countries": ["JP"],
-	"lengthKm": 72,
-	"days": null,
-	"highestPointM": 1320,
+	"lengthKm": 70,
+	"days": {
+		"min": 4,
+		"max": 4
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.tb-kumano.jp/en/kumano-kodo/",

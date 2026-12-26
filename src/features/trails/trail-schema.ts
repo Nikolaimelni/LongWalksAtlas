@@ -76,6 +76,7 @@ const trailFields = z.strictObject({
 	countries: z.array(z.string().regex(/^[A-Z]{2}$/)).min(1),
 	lengthKm: z.number().positive().nullable(),
 	days: dayRange.nullable(),
+	daysCoverReturn: z.literal(true).optional(),
 	highestPointM: z.int().optional(),
 	stages: z.array(stage).default([]),
 	bestSeason: z.array(z.enum(months)),

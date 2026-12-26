@@ -15,12 +15,18 @@
 	},
 	"countries": ["JP"],
 	"lengthKm": 36,
-	"days": null,
-	"highestPointM": 710,
+	"days": {
+		"min": 2,
+		"max": 2
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/",
-	"sources": ["https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/"],
+	"sources": [
+		"https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/",
+		"https://visitwakayama.jp/en/itineraries/detail_147.html",
+		"https://visitwakayama.jp/en/itineraries/detail_148.html"
+	],
 	"photo": {
 		"commons": "File:Daimonzaka25 2048.jpg"
 	},

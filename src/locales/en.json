@@ -104,6 +104,7 @@
 		"prevPhoto": "Previous photo",
 		"nextPhoto": "Next photo",
 		"photoN": "Photo {{n}} of {{total}}",
+		"daysCoverReturn": "The length is one way; the days also cover the walk back.",
 		"daysEstimated": "No source gives the days on foot, so they are worked out from the length at {{pace}} a day.",
 		"daysUnknown": "No source gives the days on foot. The trail goes above {{height}}, where getting used to the altitude sets the pace, so the atlas does not work them out from the length.",
 		"stages": "Stages and overnight stops",

@@ -15,8 +15,10 @@
 	},
 	"countries": ["AT", "SI", "IT"],
 	"lengthKm": 720,
-	"days": null,
-	"highestPointM": 2370,
+	"days": {
+		"min": 30,
+		"max": 30
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.julius-kugy-alpine-trail.com/",

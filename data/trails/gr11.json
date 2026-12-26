@@ -15,8 +15,10 @@
 	},
 	"countries": ["ES"],
 	"lengthKm": 800,
-	"days": null,
-	"highestPointM": 2810,
+	"days": {
+		"min": 46,
+		"max": 46
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.senderosgr.es/es/gr-11-ruta-transpirenaica/",

@@ -15,14 +15,17 @@
 	},
 	"countries": ["JP"],
 	"lengthKm": 80,
-	"days": null,
-	"highestPointM": 960,
+	"days": {
+		"min": 4,
+		"max": 4
+	},
 	"bestSeason": ["may", "jun", "jul", "aug", "sep", "oct", "nov"],
 	"badges": [],
 	"officialUrl": "https://takashima-trail.jp/about",
 	"sources": [
 		"https://takashima-trail.jp/about",
-		"https://takashima-trail.jp/"
+		"https://takashima-trail.jp/",
+		"https://www.bepal.net/archives/167732"
 	],
 	"photo": {
 		"commons": "File:Awagara-goe Pass on the border between Shiga and Fukui Prefectures.jpg"

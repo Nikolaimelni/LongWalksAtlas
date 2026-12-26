@@ -15,13 +15,16 @@
 	},
 	"countries": ["HK"],
 	"lengthKm": 100,
-	"days": null,
-	"highestPointM": 920,
+	"days": {
+		"min": 4,
+		"max": 5
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.afcd.gov.hk/",
 	"sources": [
-		"https://www.discoverhongkong.com/eng/place-to-go/travel.guide-maclehose-trail.html"
+		"https://www.discoverhongkong.com/eng/place-to-go/travel.guide-maclehose-trail.html",
+		"https://www.takeyourbackpack.com/backpacking-in-hong-kong/hike-maclehose-trail/"
 	],
 	"photo": {
 		"commons": "File:20260308 High Island Reservoir (130147).jpg"

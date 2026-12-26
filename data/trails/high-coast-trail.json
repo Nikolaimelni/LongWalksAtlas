@@ -14,13 +14,15 @@
 		"coords": [18.715, 63.29]
 	},
 	"countries": ["SE"],
-	"lengthKm": 128.6,
-	"days": null,
-	"highestPointM": 280,
+	"lengthKm": 135,
+	"days": {
+		"min": 7,
+		"max": 9
+	},
 	"bestSeason": [],
 	"badges": ["unesco"],
-	"officialUrl": "https://www.hogakusten.com/sv/media/265",
-	"sources": ["https://www.hogakusten.com/sv/media/265"],
+	"officialUrl": "https://www.hogakusten.com/en/high-coast-ridge",
+	"sources": ["https://www.hogakusten.com/en/high-coast-ridge"],
 	"photo": {
 		"commons": "File:Skuleberget 2016 11.jpg"
 	},

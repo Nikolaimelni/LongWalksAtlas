@@ -8,4 +8,4 @@ The Trail of the Eagles' Nests crosses the Kraków-Częstochowa Upland, a band o
 
 The idea of a marked trail along the castles came from the geographer Stanisław Leszczycki between the wars, and a route close to today's was laid out after the Second World War by Kazimierz Sosnowski. Leaving Kraków, the trail passes through the valleys near Ojców, then by the castles of Smoleń, Ogrodzieniec, Morsko, Bobolice, Mirów and Olsztyn before reaching Częstochowa, home of the Jasna Góra monastery.
 
-The Silesian tourism portal lists the trail at 164 km, although its own route table and description give slightly different figures. It suggests no number of days; with frequent villages, guesthouses and train links, the route is easy to split into day stages.
+The Silesian tourism portal lists the trail at 164 km, although its own route table and description give slightly different figures. It suggests five to nine days for the whole trail; with frequent villages, guesthouses and train links, the route is easy to split into day stages.

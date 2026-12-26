@@ -104,6 +104,7 @@
 		"prevPhoto": "Föregående foto",
 		"nextPhoto": "Nästa foto",
 		"photoN": "Foto {{n}} av {{total}}",
+		"daysCoverReturn": "Längden gäller enkel väg, medan dagarna även omfattar återvägen.",
 		"daysEstimated": "Ingen källa anger antalet dagar, så de är beräknade utifrån längden med {{pace}} per dag.",
 		"daysUnknown": "Ingen källa anger antalet dagar. Leden går över {{height}}, där höjdanpassningen avgör tempot, så atlasen räknar inte fram dem ur längden.",
 		"stages": "Etapper och övernattning",

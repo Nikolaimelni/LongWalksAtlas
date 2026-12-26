@@ -15,12 +15,17 @@
 	},
 	"countries": ["LB"],
 	"lengthKm": 470,
-	"days": null,
-	"highestPointM": 2000,
+	"days": {
+		"min": 27,
+		"max": 30
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.lebanontrail.org/",
-	"sources": ["https://www.lebanontrail.org/"],
+	"sources": [
+		"https://www.lebanontrail.org/",
+		"https://en.wikipedia.org/wiki/Lebanon_Mountain_Trail"
+	],
 	"photo": {
 		"commons": "File:View of the Kadisha Valley, Lebanon.jpg"
 	},

@@ -1,6 +1,6 @@
 ---
 title: "Kumano Kodo - Kohechi"
-summary: "A tough mountain pilgrim path of about 72 km between the Buddhist centre of Kōyasan and the Kumano Hongu Taisha shrine in Japan's Kii Peninsula."
+summary: "A tough mountain pilgrim path of about 70 km between the Buddhist centre of Kōyasan and the Kumano Hongu Taisha shrine in Japan's Kii Peninsula."
 status: reviewed
 ---
 

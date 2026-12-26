@@ -104,6 +104,7 @@
 		"prevPhoto": "Vorige foto",
 		"nextPhoto": "Volgende foto",
 		"photoN": "Foto {{n}} van {{total}}",
+		"daysCoverReturn": "De lengte geldt voor de heenweg; de dagen zijn inclusief de terugweg.",
 		"daysEstimated": "Geen bron noemt het aantal dagen, dus dat is berekend uit de lengte bij {{pace}} per dag.",
 		"daysUnknown": "Geen enkele bron noemt het aantal dagen. De route komt boven {{height}}, waar het wennen aan de hoogte het tempo bepaalt, dus de atlas berekent het niet uit de lengte.",
 		"stages": "Etappes en overnachtingsplaatsen",

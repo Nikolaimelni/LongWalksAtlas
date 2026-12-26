@@ -15,8 +15,10 @@
 	},
 	"countries": ["IE"],
 	"lengthKm": 127,
-	"days": null,
-	"highestPointM": 620,
+	"days": {
+		"min": 7,
+		"max": 10
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.wicklowway.com/",

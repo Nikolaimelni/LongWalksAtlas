@@ -116,6 +116,7 @@
 		"prevPhoto": "Poprzednie zdjęcie",
 		"nextPhoto": "Następne zdjęcie",
 		"photoN": "Zdjęcie {{n}} z {{total}}",
+		"daysCoverReturn": "Długość podano w jedną stronę, a liczba dni obejmuje też drogę powrotną.",
 		"daysEstimated": "Żadne źródło nie podaje liczby dni, więc obliczono ją na podstawie długości przy {{pace}} dziennie.",
 		"daysUnknown": "Żadne źródło nie podaje liczby dni. Szlak prowadzi powyżej {{height}}, gdzie tempo wyznacza aklimatyzacja, dlatego atlas nie oblicza jej z długości.",
 		"stages": "Etapy i noclegi",

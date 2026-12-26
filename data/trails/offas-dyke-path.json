@@ -15,12 +15,17 @@
 	},
 	"countries": ["GB"],
 	"lengthKm": 285,
-	"days": null,
-	"highestPointM": 700,
+	"days": {
+		"min": 12,
+		"max": 14
+	},
 	"bestSeason": ["apr", "may", "jun", "jul", "aug", "sep", "oct"],
 	"badges": [],
 	"officialUrl": "https://www.nationaltrail.co.uk/en_GB/trails/offas-dyke-path/",
-	"sources": ["https://www.nationaltrail.co.uk/en_GB/trails/offas-dyke-path/"],
+	"sources": [
+		"https://www.nationaltrail.co.uk/en_GB/trails/offas-dyke-path/",
+		"https://www.visitwales.com/node/3306"
+	],
 	"photo": {
 		"commons": "File:On Offa's Dyke Path by Pen Twyn Hill Fort above Pandy - geograph.org.uk - 6006436.jpg"
 	},

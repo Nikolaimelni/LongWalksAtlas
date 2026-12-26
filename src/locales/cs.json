@@ -116,6 +116,7 @@
 		"prevPhoto": "Předchozí fotografie",
 		"nextPhoto": "Další fotografie",
 		"photoN": "Fotografie {{n}} z {{total}}",
+		"daysCoverReturn": "Délka je uvedena jedním směrem, počet dní zahrnuje i cestu zpět.",
 		"daysEstimated": "Žádný zdroj neuvádí počet dní strávených pěšky, proto jsou vypočítány na základě denní délky u{{pace}}.",
 		"daysUnknown": "Žádný zdroj neuvádí počet dní. Trasa vede nad {{height}}, kde tempo určuje aklimatizace, proto ho atlas nepočítá z délky.",
 		"stages": "Etapy a noclehy",

@@ -15,8 +15,10 @@
 	},
 	"countries": ["LK"],
 	"lengthKm": 300,
-	"days": null,
-	"highestPointM": 2170,
+	"days": {
+		"min": 22,
+		"max": 22
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://thepekoetrail.org/",

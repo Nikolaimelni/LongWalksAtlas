@@ -15,12 +15,17 @@
 	},
 	"countries": ["UA"],
 	"lengthKm": null,
-	"days": null,
-	"highestPointM": 340,
+	"days": {
+		"min": 14,
+		"max": 16
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.caminopodolico.net/",
-	"sources": ["https://www.caminopodolico.net/"],
+	"sources": [
+		"https://www.caminopodolico.net/",
+		"https://www.caminopodolico.net/en/about-project"
+	],
 	"photo": {
 		"commons": "File:68-104-9007 Kamianets-Podilskyi Fortress RB 18 2.jpg"
 	},

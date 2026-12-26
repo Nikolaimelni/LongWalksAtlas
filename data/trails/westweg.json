@@ -15,8 +15,10 @@
 	},
 	"countries": ["DE", "CH"],
 	"lengthKm": 285,
-	"days": null,
-	"highestPointM": 1480,
+	"days": {
+		"min": 12,
+		"max": 13
+	},
 	"bestSeason": ["jun", "jul", "aug", "sep", "oct"],
 	"badges": [],
 	"officialUrl": "https://www.schwarzwald-tourismus.info/erleben/wandern/fernwandern/westweg",

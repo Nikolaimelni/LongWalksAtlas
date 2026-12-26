@@ -15,12 +15,17 @@
 	},
 	"countries": ["GB", "FR", "CH", "IT"],
 	"lengthKm": 3200,
-	"days": null,
-	"highestPointM": 2510,
+	"days": {
+		"min": 130,
+		"max": 150
+	},
 	"bestSeason": [],
 	"badges": ["coe-cultural-route"],
 	"officialUrl": "https://www.coe.int/web/cultural-routes/the-via-francigena",
-	"sources": ["https://www.coe.int/web/cultural-routes/the-via-francigena"],
+	"sources": [
+		"https://www.coe.int/web/cultural-routes/the-via-francigena",
+		"https://thru-hiking.com/?p=9867"
+	],
 	"photo": {
 		"commons": "File:Cap Blanc-Nez.- Le mont d'hubert (9).jpg"
 	},

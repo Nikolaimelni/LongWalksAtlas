@@ -15,12 +15,17 @@
 	},
 	"countries": ["US"],
 	"lengthKm": 222,
-	"days": null,
-	"highestPointM": 920,
+	"days": {
+		"min": 8,
+		"max": 11
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.lakeplacid.com/hiking/northvillelake-placid-trail",
-	"sources": ["https://www.lakeplacid.com/hiking/northvillelake-placid-trail"],
+	"sources": [
+		"https://www.lakeplacid.com/hiking/northvillelake-placid-trail",
+		"https://albany.adk.org/about-our-chapter/northville-placid-trail/"
+	],
 	"photo": {
 		"commons": "File:Seward Mountain, The Seward Range from Long Lake - panoramio.jpg"
 	},

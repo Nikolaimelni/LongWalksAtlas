@@ -15,12 +15,17 @@
 	},
 	"countries": ["CA"],
 	"lengthKm": 336,
-	"days": null,
-	"highestPointM": 260,
+	"days": {
+		"min": 12,
+		"max": 17
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.eastcoasttrail.com/",
-	"sources": ["https://www.eastcoasttrail.com/"],
+	"sources": [
+		"https://www.eastcoasttrail.com/",
+		"https://offtracktravel.ca/east-coast-trail/"
+	],
 	"photo": {
 		"commons": "File:Seal cove.jpg"
 	},

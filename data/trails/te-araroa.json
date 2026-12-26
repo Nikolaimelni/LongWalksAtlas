@@ -15,12 +15,17 @@
 	},
 	"countries": ["NZ"],
 	"lengthKm": 3000,
-	"days": null,
-	"highestPointM": 1930,
+	"days": {
+		"min": 120,
+		"max": 180
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.teararoa.org.nz/the-trail/",
-	"sources": ["https://www.teararoa.org.nz/the-trail/"],
+	"sources": [
+		"https://www.teararoa.org.nz/the-trail/",
+		"https://teararoa.org.nz/before-you-go"
+	],
 	"photo": {
 		"commons": "File:Te Araroa Trail by Lake Clearwater, Canterbury, New Zealand 03.jpg"
 	},

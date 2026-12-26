@@ -15,12 +15,18 @@
 	},
 	"countries": ["PT", "ES"],
 	"lengthKm": 620,
-	"days": null,
-	"highestPointM": 480,
+	"days": {
+		"min": 25,
+		"max": 26
+	},
 	"bestSeason": ["apr", "may", "jun", "sep", "oct"],
 	"badges": ["coe-cultural-route"],
 	"officialUrl": "https://www.visitportugal.com/pt-pt/destinos/porto-e-norte/229178",
-	"sources": ["https://en.wikipedia.org/wiki/Portuguese_Way"],
+	"sources": [
+		"https://en.wikipedia.org/wiki/Portuguese_Way",
+		"https://www.gronze.com/camino-portugues/informacion",
+		"https://www.pilgrim.es/camino-portugues/"
+	],
 	"photo": {
 		"commons": "File:Caminho Português Impressions 01.jpg"
 	},

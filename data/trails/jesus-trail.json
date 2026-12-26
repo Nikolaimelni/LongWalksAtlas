@@ -15,8 +15,10 @@
 	},
 	"countries": ["IL"],
 	"lengthKm": 65,
-	"days": null,
-	"highestPointM": 490,
+	"days": {
+		"min": 3,
+		"max": 4
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://jesustrail.com/",

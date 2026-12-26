@@ -1,6 +1,6 @@
 ---
 title: "Kumano Kodo - Nakahechi"
-summary: "The main Kumano Kodo pilgrim route in Japan's Kii Peninsula, from Takijiri to the Kumano Hongu Taisha shrine, usually walked in two to four days."
+summary: "The main Kumano Kodo pilgrim route in Japan's Kii Peninsula, from Takijiri to the Kumano Hongu Taisha shrine, usually walked in two days."
 status: reviewed
 ---
 

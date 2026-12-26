@@ -110,6 +110,7 @@
 		"prevPhoto": "Fotografia anterior",
 		"nextPhoto": "Fotografia seguinte",
 		"photoN": "Fotografia {{n}} de {{total}}",
+		"daysCoverReturn": "O comprimento é só de ida; os dias incluem também o regresso.",
 		"daysEstimated": "Nenhuma fonte indica os dias a pé, por isso foram calculados a partir do comprimento, a {{pace}} por dia.",
 		"daysUnknown": "Nenhuma fonte indica os dias a pé. O percurso ultrapassa os {{height}}, onde é a aclimatação que dita o ritmo, por isso o atlas não os calcula a partir do comprimento.",
 		"stages": "Etapas e locais para dormir",

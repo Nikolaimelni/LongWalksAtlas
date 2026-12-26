@@ -15,12 +15,17 @@
 	},
 	"countries": ["US"],
 	"lengthKm": 124,
-	"days": null,
-	"highestPointM": 1080,
+	"days": {
+		"min": 5,
+		"max": 10
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://visitoconeesc.com/foothills-trail",
-	"sources": ["https://visitoconeesc.com/foothills-trail"],
+	"sources": [
+		"https://visitoconeesc.com/foothills-trail",
+		"https://www.treelinereview.com/where-to-go/foothills-trail-backpacking-carolina"
+	],
 	"photo": {
 		"commons": "File:Fall morning on Lake Jocassee. - panoramio.jpg"
 	},

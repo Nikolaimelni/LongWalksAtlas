@@ -15,12 +15,17 @@
 	},
 	"countries": ["AU"],
 	"lengthKm": 262,
-	"days": null,
-	"highestPointM": 160,
+	"days": {
+		"min": 14,
+		"max": 14
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://greatsouthwestwalk.com/",
-	"sources": ["https://greatsouthwestwalk.com/"],
+	"sources": [
+		"https://greatsouthwestwalk.com/",
+		"https://greatsouthwestwalk.com/walks/"
+	],
 	"photo": {
 		"commons": "File:(AUS-Victoria) Cape Nelson Lighthouse 2025-12-11 - 1.jpg"
 	},

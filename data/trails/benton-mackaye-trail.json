@@ -15,12 +15,17 @@
 	},
 	"countries": ["US"],
 	"lengthKm": 463,
-	"days": null,
-	"highestPointM": 1750,
+	"days": {
+		"min": 21,
+		"max": 28
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://bmta.org/",
-	"sources": ["https://bmta.org/"],
+	"sources": [
+		"https://bmta.org/",
+		"https://bmta.org/blog/thru-hiking-the-benton-mackaye-trail-embrace-the-wilderness/"
+	],
 	"photo": {
 		"commons": "File:Lake View Drive-Tuckasegee River.jpg"
 	},

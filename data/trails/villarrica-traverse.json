@@ -14,13 +14,18 @@
 		"coords": [-71.5665, -39.5425]
 	},
 	"countries": ["CL"],
-	"lengthKm": 46.5,
-	"days": null,
-	"highestPointM": 1920,
+	"lengthKm": 81,
+	"days": {
+		"min": 5,
+		"max": 6
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.conaf.cl/parques/parque-nacional-villarrica/",
-	"sources": ["https://www.conaf.cl/parques/parque-nacional-villarrica/"],
+	"sources": [
+		"https://www.conaf.cl/parques/parque-nacional-villarrica/",
+		"https://besthike.com/s-america/patagonian-andes/villarrica-traverse"
+	],
 	"photo": {
 		"commons": "File:Laguna Azul Parque Nacional Villarrica 15.jpg"
 	},

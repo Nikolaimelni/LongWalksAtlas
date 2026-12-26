@@ -15,8 +15,10 @@
 	},
 	"countries": ["DE"],
 	"lengthKm": 116,
-	"days": null,
-	"highestPointM": 540,
+	"days": {
+		"min": 8,
+		"max": 8
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.saechsische-schweiz.de/malerweg",

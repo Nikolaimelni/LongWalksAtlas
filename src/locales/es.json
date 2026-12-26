@@ -110,6 +110,7 @@
 		"prevPhoto": "Foto anterior",
 		"nextPhoto": "Foto siguiente",
 		"photoN": "Foto {{n}} de {{total}}",
+		"daysCoverReturn": "La longitud es solo de ida; los días incluyen también la vuelta.",
 		"daysEstimated": "Ninguna fuente indica los días a pie, así que se calculan a partir de la longitud, a {{pace}} por día.",
 		"daysUnknown": "Ninguna fuente indica los días a pie. La ruta supera los {{height}}, donde la aclimatación marca el ritmo, así que el atlas no los calcula a partir de la longitud.",
 		"stages": "Etapas y lugares para dormir",

@@ -15,12 +15,17 @@
 	},
 	"countries": ["CA"],
 	"lengthKm": 180,
-	"days": null,
-	"highestPointM": 1290,
+	"days": {
+		"min": 10,
+		"max": 12
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://sunshinecoasttrail.com/",
-	"sources": ["https://sunshinecoasttrail.com/"],
+	"sources": [
+		"https://sunshinecoasttrail.com/",
+		"https://www.wta.org/news/magazine/northwest-weekends/hike-hut-to-hut-sunshine-coast"
+	],
 	"photo": {
 		"commons": "File:Fun on the Sunshine Coast Trails (43814955675).jpg"
 	},

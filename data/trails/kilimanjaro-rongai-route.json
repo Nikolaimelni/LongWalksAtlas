@@ -19,6 +19,7 @@
 		"min": 6,
 		"max": 7
 	},
+	"daysCoverReturn": true,
 	"bestSeason": ["jul", "aug", "sep", "dec", "jan", "feb"],
 	"badges": ["unesco"],
 	"officialUrl": "https://tanzaniaparks.go.tz/kilimanjaro/visitor-guide",

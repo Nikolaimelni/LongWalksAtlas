@@ -15,12 +15,19 @@
 	},
 	"countries": ["US", "CA"],
 	"lengthKm": 53,
-	"days": null,
-	"highestPointM": 1100,
+	"days": {
+		"min": 3,
+		"max": 5
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.nps.gov/klgo/planyourvisit/chilkoottrail.htm",
-	"sources": ["https://www.nps.gov/klgo/planyourvisit/chilkoottrail.htm"],
+	"sources": [
+		"https://www.nps.gov/klgo/planyourvisit/chilkoottrail.htm",
+		"https://www.nps.gov/articles/getaway-klgo.htm",
+		"https://www.nps.gov/klgo/learn/news/2026-04-15-chilkoot-reservations.htm",
+		"https://parks.canada.ca/lhn-nhs/yt/chilkoot/activ/randonnee-cdn-hiking"
+	],
 	"photo": {
 		"commons": "File:ChilkootTrailMeltOff.jpg"
 	},

@@ -14,7 +14,7 @@
 		"coords": [30.0432, 0.3422]
 	},
 	"countries": ["UG"],
-	"lengthKm": null,
+	"lengthKm": 58,
 	"days": {
 		"min": 7,
 		"max": 7
@@ -22,7 +22,10 @@
 	"bestSeason": ["jan", "jun", "jul"],
 	"badges": [],
 	"officialUrl": "https://ugandawildlife.org/tours/rwenzori-mountains",
-	"sources": ["https://ugandawildlife.org/tours/rwenzori-mountains"],
+	"sources": [
+		"https://ugandawildlife.org/tours/rwenzori-mountains",
+		"https://www.kabiraugandasafaris.com/central-circuit-route-trail-rwenzori-mountains.html"
+	],
 	"photo": {
 		"commons": "File:Ruwenzori Lake Kitandara.jpg"
 	},

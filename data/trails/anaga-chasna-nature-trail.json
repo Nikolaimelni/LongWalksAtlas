@@ -15,8 +15,10 @@
 	},
 	"countries": ["ES"],
 	"lengthKm": 93,
-	"days": null,
-	"highestPointM": 2430,
+	"days": {
+		"min": 5,
+		"max": 5
+	},
 	"bestSeason": [],
 	"badges": ["unesco"],
 	"officialUrl": "https://caminosnaturales.es/en/red-de-caminos-naturales/camino-detalle/sector-canario/anaga-chasna",

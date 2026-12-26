@@ -8,4 +8,4 @@ The Vía de la Plata follows the Roman road that linked Mérida and Astorga. Pil
 
 On the way it passes the Roman theatre and bridge at Mérida, the walled old town of Cáceres and the university city of Salamanca, with long, empty stretches of oak pasture between them. Villages are further apart than on the northern routes, and summer in Extremadura is very hot, so most pilgrims walk in spring or autumn.
 
-Depending on where you start, it is 800 to 900 km, usually walked in about 32 stages.
+From Seville to Astorga it is about 700 km, which the Spanish guide Gronze divides into 27 stages. Spain's tourist board describes the longer road to Gijón on the north coast, 800 to 900 km in about 32 stages.

@@ -15,13 +15,16 @@
 	},
 	"countries": ["ES"],
 	"lengthKm": 118.8,
-	"days": null,
-	"highestPointM": 480,
+	"days": {
+		"min": 5,
+		"max": 5
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.caminodesantiago.gal/en/make-plans/the-ways/the-fisterra-and-muxia-way",
 	"sources": [
-		"https://www.caminodesantiago.gal/en/make-plans/the-ways/the-fisterra-and-muxia-way"
+		"https://www.caminodesantiago.gal/en/make-plans/the-ways/the-fisterra-and-muxia-way",
+		"https://www.spain.info/es/ruta/camino-santiago-fisterra-muxia/"
 	],
 	"photo": {
 		"commons": "File:Negreira.Portor.Galiza.139.jpg"

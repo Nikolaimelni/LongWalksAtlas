@@ -15,14 +15,17 @@
 	},
 	"countries": ["GB"],
 	"lengthKm": 1400,
-	"days": null,
-	"highestPointM": 360,
+	"days": {
+		"min": 42,
+		"max": 56
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://cyfoethnaturiolcymru.gov.uk/days-out/wales-coast-path?lang=en",
 	"sources": [
 		"https://cyfoethnaturiolcymru.gov.uk/days-out/wales-coast-path?lang=en",
-		"https://www.walescoastpath.gov.uk/?lang=en"
+		"https://www.walescoastpath.gov.uk/?lang=en",
+		"https://tfw.wales/places/things-to-do-in/wales-coastal-path"
 	],
 	"photo": {
 		"commons": "File:On Wales Coast Path - view WSW towards Porth Cadlan & Maen Gwenonwy - geograph.org.uk - 7377793.jpg"

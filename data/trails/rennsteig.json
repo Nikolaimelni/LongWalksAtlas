@@ -15,8 +15,10 @@
 	},
 	"countries": ["DE"],
 	"lengthKm": 170,
-	"days": null,
-	"highestPointM": 970,
+	"days": {
+		"min": 4,
+		"max": 8
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.thueringer-wald.com/en/rennsteig",

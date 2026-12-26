@@ -14,14 +14,15 @@
 		"coords": [21.6574, 48.3862]
 	},
 	"countries": ["HU"],
-	"lengthKm": 869,
+	"lengthKm": 880.3,
 	"days": null,
 	"highestPointM": 170,
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://hellohungary.hu/en/active/blue-trail-through-the-alfold-great-plain-region",
 	"sources": [
-		"https://hellohungary.hu/en/active/blue-trail-through-the-alfold-great-plain-region"
+		"https://hellohungary.hu/en/active/blue-trail-through-the-alfold-great-plain-region",
+		"https://www.kektura.hu/ak-szakaszok"
 	],
 	"photo": {
 		"commons": "File:Csorge Lake NE part, 2016 Szekszard.jpg"

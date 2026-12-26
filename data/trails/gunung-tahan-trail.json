@@ -19,6 +19,7 @@
 		"min": 7,
 		"max": 7
 	},
+	"daysCoverReturn": true,
 	"bestSeason": ["mar", "apr", "may", "jun", "jul", "aug"],
 	"badges": [],
 	"officialUrl": "https://wildlife.gov.my/index.php/en/public/2016-05-10-02-34-43/taman-negara-pahang-kuala-tahan",

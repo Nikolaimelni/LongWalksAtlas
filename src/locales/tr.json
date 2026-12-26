@@ -104,6 +104,7 @@
 		"prevPhoto": "Önceki fotoğraf",
 		"nextPhoto": "Sonraki fotoğraf",
 		"photoN": "Fotoğraf {{n}}/{{total}}",
+		"daysCoverReturn": "Uzunluk tek yön içindir; gün sayısına dönüş yolu da dahildir.",
 		"daysEstimated": "Hiçbir kaynak gün sayısını vermiyor, bu yüzden uzunluktan günde {{pace}} yürüyüşe göre hesaplandı.",
 		"daysUnknown": "Hiçbir kaynak yürüyüş gününü belirtmiyor. Rota, tempoyu irtifaya alışmanın belirlediği {{height}} üzerine çıkıyor, bu yüzden atlas gün sayısını uzunluktan hesaplamıyor.",
 		"stages": "Etaplar ve konaklama yerleri",

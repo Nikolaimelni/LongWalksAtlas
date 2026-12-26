@@ -1,6 +1,6 @@
 ---
 title: "St James Walkway"
-summary: "A five-day tramp of about 65 km through the beech forest and tussock valleys of the St James Conservation Area, from Lewis Pass to Boyle Village."
+summary: "A five-day tramp of about 66 km through the beech forest and tussock valleys of the St James Conservation Area, from Lewis Pass to Boyle Village."
 status: machine
 ---
 

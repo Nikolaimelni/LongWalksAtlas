@@ -15,14 +15,17 @@
 	},
 	"countries": ["CA"],
 	"lengthKm": 325,
-	"days": null,
-	"highestPointM": 210,
+	"days": {
+		"min": 9,
+		"max": 16
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.rideautrail.org/",
 	"sources": [
 		"https://www.rideautrail.org/about/history/",
-		"https://en.wikipedia.org/wiki/Rideau_Trail"
+		"https://en.wikipedia.org/wiki/Rideau_Trail",
+		"https://www.rideautrail.org/discover-the-trail/faq/"
 	],
 	"photo": {
 		"commons": "File:Lockmaster's House - Detached Lock.JPG"

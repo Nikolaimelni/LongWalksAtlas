@@ -28,6 +28,7 @@ export function TrailNotes({
 		>
 			{content.lang !== lang && <p>{t("trail.fallback")}</p>}
 			{summary.lengthSource === "osm" && <p>{t("trail.lengthFromMap")}</p>}
+			{file.daysCoverReturn && <p>{t("trail.daysCoverReturn")}</p>}
 			{summary.daysSource === "estimate" && (
 				<p>{t("trail.daysEstimated", { pace: format.pace })}</p>
 			)}

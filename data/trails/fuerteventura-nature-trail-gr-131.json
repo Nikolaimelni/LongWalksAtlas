@@ -15,8 +15,10 @@
 	},
 	"countries": ["ES"],
 	"lengthKm": 153,
-	"days": null,
-	"highestPointM": 630,
+	"days": {
+		"min": 9,
+		"max": 9
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://caminosnaturales.es/en/red-de-caminos-naturales/camino-detalle/sector-canario/fuerteventura",

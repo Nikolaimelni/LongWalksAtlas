@@ -110,6 +110,7 @@
 		"prevPhoto": "Photo précédente",
 		"nextPhoto": "Photo suivante",
 		"photoN": "Photo {{n}} sur {{total}}",
+		"daysCoverReturn": "La longueur vaut pour l’aller seul ; les jours comprennent aussi le retour.",
 		"daysEstimated": "Aucune source ne donne le nombre de jours : il est calculé à partir de la longueur, à raison de {{pace}} par jour.",
 		"daysUnknown": "Aucune source n'indique le nombre de jours. L'itinéraire dépasse {{height}} d'altitude, où l'acclimatation impose le rythme : l'atlas ne le calcule donc pas à partir de la longueur.",
 		"stages": "Étapes et lieux d'hébergement",

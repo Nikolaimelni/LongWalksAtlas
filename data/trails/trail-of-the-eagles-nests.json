@@ -15,8 +15,10 @@
 	},
 	"countries": ["PL"],
 	"lengthKm": 164,
-	"days": null,
-	"highestPointM": 490,
+	"days": {
+		"min": 5,
+		"max": 9
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://slaskie.travel/en-US/Trasy/Pokaz/10801",

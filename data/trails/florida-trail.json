@@ -14,15 +14,19 @@
 		"coords": [-87.2874, 30.3277]
 	},
 	"countries": ["US"],
-	"lengthKm": 2414,
-	"days": null,
-	"highestPointM": 90,
+	"lengthKm": 2072,
+	"days": {
+		"min": 60,
+		"max": 90
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://home.nps.gov/thingstodo/florida-national-scenic-trail.htm",
 	"sources": [
 		"https://home.nps.gov/thingstodo/florida-national-scenic-trail.htm",
-		"https://floridadep.gov/sites/default/files/Florida%20National%20Scenic%20Trail%20flyer.pdf"
+		"https://floridadep.gov/sites/default/files/Florida%20National%20Scenic%20Trail%20flyer.pdf",
+		"https://floridatrail.org/thru-hike/",
+		"https://floridatrail.org/faqs/"
 	],
 	"photo": {
 		"commons": "File:Alapaha River Rise - panoramio.jpg"

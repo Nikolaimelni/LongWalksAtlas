@@ -15,8 +15,10 @@
 	},
 	"countries": ["ES"],
 	"lengthKm": 825,
-	"days": null,
-	"highestPointM": 890,
+	"days": {
+		"min": 35,
+		"max": 35
+	},
 	"bestSeason": ["apr", "may", "sep", "oct"],
 	"badges": ["unesco"],
 	"officialUrl": "https://www.spain.info/en/camino-santiago/northern-way-camino-coast/",

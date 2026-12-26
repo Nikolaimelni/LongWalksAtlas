@@ -15,12 +15,17 @@
 	},
 	"countries": ["IL"],
 	"lengthKm": 1100,
-	"days": null,
-	"highestPointM": 1180,
+	"days": {
+		"min": 45,
+		"max": 60
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.teva.org.il/israel-national-trail",
-	"sources": ["https://www.teva.org.il/israel-national-trail"],
+	"sources": [
+		"https://www.teva.org.il/israel-national-trail",
+		"https://www.ynetnews.com/travel/article/5479803"
+	],
 	"photo": {
 		"commons": "File:1בקעת תמנע.jpg"
 	},

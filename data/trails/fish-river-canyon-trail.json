@@ -15,12 +15,17 @@
 	},
 	"countries": ["NA"],
 	"lengthKm": 90,
-	"days": null,
-	"highestPointM": 420,
+	"days": {
+		"min": 4,
+		"max": 5
+	},
 	"bestSeason": [],
 	"badges": [],
 	"officialUrl": "https://www.nwr.com.na/resorts/hobas-lodge/",
-	"sources": ["https://www.nwr.com.na/resorts/hobas-lodge/"],
+	"sources": [
+		"https://www.nwr.com.na/resorts/hobas-lodge/",
+		"https://www.divergenttravelers.com/fish-river-canyon-namibia/"
+	],
 	"photo": {
 		"commons": "File:Fish River Short cut.jpg"
 	},
